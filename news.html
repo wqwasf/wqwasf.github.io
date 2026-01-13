@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=3,minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+    <meta name="renderer" content="webkit" />
+    <meta name="force-rendering" content="webkit" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    
+<title>新闻资讯_卫浴风尚科技有限公司</title>
+<meta name="description" content="卫浴风尚科技有限公司 - 最新卫浴行业资讯、公司动态、产品资讯，了解行业发展趋势" />
+<meta name="keywords" content="卫浴新闻, 行业动态, 公司新闻, 卫浴资讯, 智能卫浴" />
+
+<link href="favicon.ico" rel="shortcut icon" type="image/x-icon" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+<style>
+    /* 全局样式 */
+    :root {
+        --primary-color: #1a6b9e;
+        --secondary-color: #0d4c73;
+        --accent-color: #ff9800;
+        --light-color: #f8f9fa;
+        --dark-color: #343a40;
+    }
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+        color: #333;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+    
+    .container {
+        max-width: 1200px;
+    }
+    
+    a {
+        color: var(--primary-color);
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    
+    a:hover {
+        color: var(--secondary-color);
+        text-decoration: none;
+    }
+    
+    .btn-primary {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        padding: 10px 25px;
+        border-radius: 4px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+        background-color: var(--secondary-color);
+        border-color: var(--secondary-color);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* 导航栏样式 */
+    .header {
+        background-color: white;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: all 0.3s ease;
+    }
+    
+    .navbar {
+        padding: 15px 0;
+    }
+    
+    .navbar-brand {
+        display: flex;
+        align-items: center;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--primary-color);
+    }
+    
+    .navbar-brand i {
+        font-size: 2rem;
+        margin-right: 10px;
+        color: var(--primary-color);
+    }
+    
+    .navbar-brand span {
+        color: var(--accent-color);
+    }
+    
+    .navbar-nav {
+        margin-left: auto;
+    }
+    
+    .nav-item {
+        margin: 0 5px;
+    }
+    
+    .nav-link {
+        font-weight: 600;
+        color: var(--dark-color) !important;
+        padding: 8px 15px !important;
+        border-radius: 4px;
+        position: relative;
+        transition: all 0.3s ease;
+    }
+    
+    .nav-link:hover, .nav-link.active {
+        color: var(--primary-color) !important;
+        background-color: rgba(26, 107, 158, 0.05);
+    }
+    
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 15px;
+        right: 15px;
+        height: 2px;
+        background-color: var(--primary-color);
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+    }
+    
+    .nav-link:hover::after, .nav-link.active::after {
+        transform: scaleX(1);
+    }
+    
+    .navbar-toggler {
+        border: none;
+        padding: 5px 10px;
+    }
+    
+    .navbar-toggler:focus {
+        outline: none;
+        box-shadow: none;
+    }
+    
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2826, 107, 158, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    
+    /* 页面横幅 */
+    .page-banner {
+        margin-top: 76px;
+        position: relative;
+        height: 600px;
+        overflow: hidden;
+    }
+    
+    .full-image-wrap {
+        width: 100%;
+        height: 100%;
+        position: relative;
+    }
+    
+    .full-image-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .page-banner-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 20px;
+    }
+    
+    .page-banner-title {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    }
+    
+    .page-banner-subtitle {
+        font-size: 1.2rem;
+        max-width: 800px;
+        margin: 0 auto;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    }
+    
+    /* 当前位置导航 */
+    .global-position-wrap {
+        background-color: var(--light-color);
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .global-position-body {
+        display: flex;
+        align-items: center;
+    }
+    
+    .global-position-text {
+        color: #666;
+        font-size: 0.95rem;
+    }
+    
+    .global-position-text a {
+        color: #666;
+        transition: color 0.3s ease;
+    }
+    
+    .global-position-text a:hover {
+        color: var(--primary-color);
+    }
+    
+    /* 主体内容区域 */
+    .page-body {
+        padding: 60px 0;
+    }
+    
+    /* 新闻分类筛选 */
+    .news-categories {
+        background-color: white;
+        border-radius: 8px;
+        padding: 25px;
+        margin-bottom: 40px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .categories-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid var(--light-color);
+    }
+    
+    .categories-options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .category-option {
+        padding: 8px 20px;
+        background-color: var(--light-color);
+        color: #666;
+        border: none;
+        border-radius: 30px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    
+    .category-option:hover, .category-option.active {
+        background-color: var(--primary-color);
+        color: white;
+    }
+    
+    /* 新闻列表样式 */
+    .article-list {
+        list-style: none;
+    }
+    
+    .article-item {
+        display: flex;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 30px;
+        transition: all 0.3s ease;
+    }
+    
+    .article-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    
+    .article-item-content {
+        flex: 1;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    
+    .article-item-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 15px;
+        line-height: 1.4;
+        transition: color 0.3s ease;
+    }
+    
+    .article-item-title:hover {
+        color: var(--secondary-color);
+    }
+    
+    .article-item-attr-list {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        margin-bottom: 15px;
+    }
+    
+    .article-item-attr-item {
+        margin-right: 20px;
+        color: #888;
+        font-size: 0.9rem;
+        display: flex;
+        align-items: center;
+    }
+    
+    .article-item-attr-title {
+        font-weight: 600;
+        margin-right: 5px;
+    }
+    
+    .article-item-desc {
+        color: #666;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .article-item-link {
+        display: inline-block;
+        color: var(--primary-color);
+        font-weight: 600;
+        padding: 8px 0;
+        position: relative;
+        width: fit-content;
+    }
+    
+    .article-item-link::after {
+        content: '';
+        position: absolute;
+        bottom: 5px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: var(--primary-color);
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+    }
+    
+    .article-item-link:hover::after {
+        transform: scaleX(1);
+    }
+    
+    .article-item-image {
+        flex: 0 0 300px;
+        max-width: 300px;
+        height: 250px;
+        overflow: hidden;
+    }
+    
+    .article-item-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+    
+    .article-item:hover .article-item-image img {
+        transform: scale(1.05);
+    }
+    
+    /* 分页样式 */
+    .pagination-wrap {
+        margin-top: 50px;
+        text-align: center;
+    }
+    
+    .pagination {
+        display: inline-flex;
+        list-style: none;
+        padding-left: 0;
+        border-radius: 4px;
+        overflow: hidden;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    
+    .pagination li {
+        margin: 0;
+    }
+    
+    .pagination li a, .pagination li span {
+        display: block;
+        padding: 10px 15px;
+        background-color: white;
+        color: #666;
+        border-right: 1px solid #eee;
+        transition: all 0.3s ease;
+    }
+    
+    .pagination li:last-child a, .pagination li:last-child span {
+        border-right: none;
+    }
+    
+    .pagination li a:hover {
+        background-color: var(--light-color);
+        color: var(--primary-color);
+    }
+    
+    .pagination li.active span {
+        background-color: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+    }
+    
+    /* 新闻分类标签 */
+    .news-tag {
+        display: inline-block;
+        padding: 4px 10px;
+        background-color: rgba(26, 107, 158, 0.1);
+        color: var(--primary-color);
+        border-radius: 4px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        margin-right: 10px;
+        margin-bottom: 5px;
+    }
+    
+    .news-tag.company {
+        background-color: rgba(26, 107, 158, 0.1);
+        color: var(--primary-color);
+    }
+    
+    .news-tag.industry {
+        background-color: rgba(255, 152, 0, 0.1);
+        color: var(--accent-color);
+    }
+    
+    .news-tag.product {
+        background-color: rgba(13, 76, 115, 0.1);
+        color: var(--secondary-color);
+    }
+    
+    /* 页脚样式 */
+    .footer {
+        background-color: var(--secondary-color);
+        color: white;
+    }
+    
+    .footer-column {
+        padding: 60px 0;
+    }
+    
+    .footer-column-body {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    
+    .footer-nav-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        flex: 1;
+    }
+    
+    .footer-nav {
+        flex: 1;
+        min-width: 200px;
+        margin-bottom: 30px;
+        padding-right: 30px;
+    }
+    
+    .footer-nav-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: white;
+    }
+    
+    .footer-nav-item {
+        margin-bottom: 10px;
+    }
+    
+    .footer-nav-link {
+        color: rgba(255, 255, 255, 0.8);
+        transition: all 0.3s ease;
+    }
+    
+    .footer-nav-link:hover {
+        color: white;
+        padding-left: 5px;
+    }
+    
+    .footer-qrcode-wrap {
+        flex: 0 0 200px;
+        text-align: center;
+    }
+    
+    .footer-qrcode {
+        max-width: 150px;
+        border-radius: 8px;
+    }
+    
+    .footer-power {
+        background-color: rgba(0, 0, 0, 0.2);
+        padding: 20px 0;
+        text-align: center;
+    }
+    
+    .footer-power-body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    
+    .footer-power-text, .footer-power a {
+        color: rgba(255, 255, 255, 0.8);
+        margin: 0 10px;
+        font-size: 0.9rem;
+    }
+    
+    .footer-power a:hover {
+        color: white;
+    }
+    
+    /* 响应式设计 */
+    @media (max-width: 992px) {
+        .article-item {
+            flex-direction: column-reverse;
+        }
+        
+        .article-item-image {
+            flex: 0 0 100%;
+            max-width: 100%;
+            height: 200px;
+        }
+        
+        .article-item-content {
+            padding: 20px;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .navbar-nav {
+            text-align: center;
+            padding: 15px 0;
+        }
+        
+        .nav-item {
+            margin: 5px 0;
+        }
+        
+        .page-banner {
+            height: 250px;
+        }
+        
+        .page-banner-title {
+            font-size: 2.2rem;
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1.1rem;
+        }
+        
+        .article-item-title {
+            font-size: 1.3rem;
+        }
+        
+        .article-item-attr-list {
+            flex-direction: column;
+        }
+        
+        .article-item-attr-item {
+            margin-right: 0;
+            margin-bottom: 5px;
+        }
+        
+        .categories-options {
+            justify-content: center;
+        }
+        
+        .footer-nav {
+            flex: 0 0 100%;
+            max-width: 100%;
+            text-align: center;
+            padding-right: 0;
+        }
+        
+        .footer-qrcode-wrap {
+            flex: 0 0 100%;
+            max-width: 100%;
+            margin-top: 30px;
+        }
+    }
+    
+    @media (max-width: 576px) {
+        .page-banner {
+            height: 200px;
+        }
+        
+        .page-banner-title {
+            font-size: 1.8rem;
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1rem;
+        }
+        
+        .article-item-image {
+            height: 180px;
+        }
+        
+        .pagination li a, .pagination li span {
+            padding: 8px 12px;
+            font-size: 0.9rem;
+        }
+    }
+</style>
+</head>
+<body>
+<div class="article-page sub-page">
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-bath"></i> 卫浴<span>风尚</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">首页</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">关于我们</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">产品中心</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="stock.html">现货库存</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="news.html">新闻资讯</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="jobs.html">人才招聘</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">联系我们</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- 页面横幅 -->
+    <div class="page-banner">
+        <div class="full-image-wrap">
+            <img src="t1.jpg" alt="新闻资讯" />
+        </div>
+        <div class="page-banner-content">
+            <h1 class="page-banner-title">新闻资讯</h1>
+            <p class="page-banner-subtitle">了解卫浴行业最新动态、公司新闻和产品资讯，把握行业发展脉搏</p>
+        </div>
+    </div>
+    
+    <!-- 当前位置导航 -->
+    <div class="global-position-wrap">
+        <div class="container">
+            <div class="global-position-body">
+                <div class="global-position-text">
+                    当前位置： <a href='index.html'>首页</a> &gt; <a href='news.html'>新闻资讯</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 主体内容 -->
+    <main class="page-body">
+        <div class="container">
+            <!-- 新闻分类筛选 -->
+            <div class="news-categories">
+                <h3 class="categories-title">新闻分类</h3>
+                <div class="categories-options">
+                    <button class="category-option active" data-category="all">全部新闻</button>
+                    <button class="category-option" data-category="company">公司动态</button>
+                    <button class="category-option" data-category="industry">行业动态</button>
+                    <button class="category-option" data-category="product">产品资讯</button>
+                </div>
+            </div>
+            
+            <!-- 新闻列表 -->
+            <ul class="article-list">
+                <!-- 新闻1 -->
+                <li class="article-item" data-category="industry">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag industry">行业动态</span>
+                            <h5 class="article-item-title">2025年智能卫浴市场规模预计突破5000亿元</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">卫浴行业报告</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-12-28</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">1285</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">根据最新行业研究报告显示，2025年中国智能卫浴市场规模预计将突破5000亿元，年复合增长率达到25.8%。智能马桶、智能淋浴系统、智能镜柜等产品成为消费升级的主要方向，特别是在一二线城市，智能卫浴产品的渗透率已经超过40%。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw1.jpg" alt="2025年智能卫浴市场规模预计突破5000亿元"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻2 -->
+                <li class="article-item" data-category="company">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag company">公司动态</span>
+                            <h5 class="article-item-title">卫浴风尚与科勒达成战略合作协议</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">公司新闻部</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-12-20</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">986</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">卫浴风尚科技有限公司与科勒公司正式签署战略合作协议，双方将在产品研发、市场拓展、售后服务等方面展开深度合作。根据协议，卫浴风尚将成为科勒在华南地区的重要合作伙伴，共同推动高端卫浴产品市场的发展。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw2.jpg" alt="卫浴风尚与科勒达成战略合作协议"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻3 -->
+                <li class="article-item" data-category="industry">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag industry">行业动态</span>
+                            <h5 class="article-item-title">节水型卫浴产品受政策鼓励，市场迎来新机遇</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">行业观察</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-12-15</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">754</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">国家发改委近日发布《节水型卫浴产品推广实施方案》，明确将对节水型马桶、节水龙头等产品给予政策支持和财政补贴。这一政策的出台，预计将带动节水型卫浴产品市场增长30%以上，为企业带来新的发展机遇。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw1.jpg" alt="节水型卫浴产品受政策鼓励，市场迎来新机遇"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻4 -->
+                <li class="article-item" data-category="product">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag product">产品资讯</span>
+                            <h5 class="article-item-title">卫浴风尚推出全新智能卫浴解决方案</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">产品研发部</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-12-10</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">1123</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">卫浴风尚科技有限公司近日推出全新智能卫浴解决方案，包括智能马桶系列、智能淋浴系统、智能浴缸等产品。该方案采用物联网技术，支持手机APP控制和语音交互，为用户提供更加智能化、个性化的卫浴体验。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw2.jpg" alt="卫浴风尚推出全新智能卫浴解决方案"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻5 -->
+                <li class="article-item" data-category="company">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag company">公司动态</span>
+                            <h5 class="article-item-title">卫浴风尚2025年度经销商大会成功举办</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">市场部</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-11-28</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">867</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">卫浴风尚科技有限公司2025年度经销商大会在深圳成功举办，来自全国各地的200多家经销商代表参加了会议。会议总结了2025年的工作成果，发布了2026年的市场战略和产品规划，并对优秀经销商进行了表彰。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw1.jpg" alt="卫浴风尚2025年度经销商大会成功举办"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻6 -->
+                <li class="article-item" data-category="industry">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag industry">行业动态</span>
+                            <h5 class="article-item-title">2026年国际卫浴展将在上海举办</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">展会组委会</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-11-20</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">692</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">2026年国际卫浴展览会将于明年3月在上海国家会展中心举办，预计将有来自全球30多个国家和地区的1000多家企业参展。展会将以"智能·绿色·健康"为主题，展示卫浴行业最新产品和技术。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw2.jpg" alt="2026年国际卫浴展将在上海举办"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻7 -->
+                <li class="article-item" data-category="company">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag company">公司动态</span>
+                            <h5 class="article-item-title">公司新展厅正式对外开放</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">行政部</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-11-15</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">543</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">卫浴风尚科技有限公司新展厅近日正式对外开放，展厅面积达800平方米，展示了公司全系列卫浴产品。新展厅采用了现代化的设计理念和智能化的展示手段，为客户提供沉浸式的产品体验。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw1.jpg" alt="公司新展厅正式对外开放"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻8 -->
+                <li class="article-item" data-category="product">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag product">产品资讯</span>
+                            <h5 class="article-item-title">智能马桶市场年增长率超25%，成为卫浴行业新增长点</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">市场研究</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-11-08</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">987</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">根据市场调研数据显示，智能马桶市场近年来保持高速增长，年增长率超过25%。随着消费者对生活品质要求的提高和智能家居概念的普及，智能马桶已成为卫浴行业的新增长点，预计未来三年市场规模将突破1000亿元。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw2.jpg" alt="智能马桶市场年增长率超25%，成为卫浴行业新增长点"/>
+                    </div>
+                </li>
+                
+                <!-- 新闻9 -->
+                <li class="article-item" data-category="industry">
+                    <div class="article-item-content">
+                        <div>
+                            <span class="news-tag industry">行业动态</span>
+                            <h5 class="article-item-title">卫浴行业绿色发展趋势明显，环保材料受青睐</h5>
+                            <ul class="article-item-attr-list">
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">文章来源：</span>
+                                    <span class="article-item-attr-value">环保观察</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">发布时间：</span>
+                                    <span class="article-item-attr-value">2025-11-01</span>
+                                </li>
+                                <li class="article-item-attr-item">
+                                    <span class="article-item-attr-title">浏览次数：</span>
+                                    <span class="article-item-attr-value">621</span>
+                                </li>
+                            </ul>
+                            <p class="article-item-desc">随着环保意识的提高，卫浴行业绿色发展趋势日益明显。可回收材料、节水技术、环保涂料等环保材料和技术在卫浴产品中的应用越来越广泛，受到消费者的青睐。未来，绿色环保将成为卫浴产品的重要竞争要素。</p>
+                        </div>
+                        <a class="article-item-link" href="#">查看更多</a>
+                    </div>
+                    <div class="article-item-image full-image-wrap">
+                        <img src="xw1.jpg" alt="卫浴行业绿色发展趋势明显，环保材料受青睐"/>
+                    </div>
+                </li>
+            </ul>
+            
+            <!-- 分页 -->
+            <div class="pagination-wrap">
+                <div class="container">
+                    <ul class="pagination">
+                        <li class="active"><span>1</span></li>
+                        <li><a href="#">2</a></li>
+                        <li><a href="#">3</a></li>
+                        <li><a href="#">4</a></li>
+                        <li><a href="#">5</a></li>
+                        <li><a href="#">下一页</a></li>
+                        <li><a href="#">末页</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-column">
+            <div class="container">
+                <div class="footer-column-body">
+                    <div class="footer-nav-wrap">
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">关于我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html">公司简介</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#development">发展历程</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#values">企业文化</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">产品中心</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">智能马桶系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">淋浴系统</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">浴缸系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">龙头花洒</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">新闻资讯</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">公司动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">行业动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">产品资讯</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">联系我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">联系方式</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">在线留言</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="jobs.html">人才招聘</a>
+                            </dd>
+                        </dl>
+                    </div>
+                    <div class="footer-qrcode-wrap">
+                        <div style="background-color: white; padding: 10px; border-radius: 8px; display: inline-block;">
+                            <i class="fas fa-qrcode fa-5x" style="color: #333;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-size: 0.9rem;">扫描二维码关注我们</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-power">
+            <div class="container">
+                <div class="footer-power-body">
+                    <span class="footer-power-text">Copyright © 卫浴风尚科技有限公司 版权所有</span>
+                    <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank">粤ICP备12345678号</a>
+                    <span class="footer-power-text">技术支持：卫浴风尚技术部</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/language.js"></script>
+<script>
+    // 导航栏滚动效果
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 50) {
+            $('.header').css('background-color', 'rgba(255, 255, 255, 0.95)');
+            $('.header').css('box-shadow', '0 5px 20px rgba(0, 0, 0, 0.1)');
+        } else {
+            $('.header').css('background-color', 'white');
+            $('.header').css('box-shadow', '0 2px 10px rgba(0, 0, 0, 0.1)');
+        }
+    });
+    
+    // 语言切换按钮
+    $('#languageSwitch').click(function() {
+        // 这里将调用language.js中的语言切换功能
+        toggleLanguage();
+    });
+    
+    // 新闻分类筛选
+    $(document).ready(function() {
+        // 当前页面导航高亮
+        var currentPage = window.location.pathname.split('/').pop();
+        $('.nav-link').each(function() {
+            if ($(this).attr('href') === currentPage) {
+                $(this).addClass('active');
+            } else {
+                $(this).removeClass('active');
+            }
+        });
+        
+        // 新闻分类筛选
+        $('.category-option').click(function() {
+            var category = $(this).data('category');
+            
+            // 更新按钮激活状态
+            $('.category-option').removeClass('active');
+            $(this).addClass('active');
+            
+            // 执行筛选
+            if (category === 'all') {
+                $('.article-item').show();
+            } else {
+                $('.article-item').hide();
+                $('.article-item[data-category="' + category + '"]').show();
+            }
+            
+            // 如果没有新闻显示，显示提示信息
+            setTimeout(function() {
+                var visibleItems = $('.article-item:visible').length;
+                if (visibleItems === 0) {
+                    if ($('#no-news-msg').length === 0) {
+                        $('.article-list').append('<div id="no-news-msg" style="text-align: center; padding: 40px; color: #666; background-color: white; border-radius: 8px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);">暂无相关新闻，请选择其他分类</div>');
+                    }
+                } else {
+                    $('#no-news-msg').remove();
+                }
+            }, 350);
+        });
+        
+        // 新闻查看更多按钮点击事件
+        $('.article-item-link').click(function(e) {
+            e.preventDefault();
+            var newsTitle = $(this).closest('.article-item').find('.article-item-title').text();
+            alert('您正在查看：' + newsTitle + '\n在实际应用中，这里将跳转到新闻详情页面。');
+        });
+        
+        // 分页点击事件
+        $('.pagination a').click(function(e) {
+            e.preventDefault();
+            var pageText = $(this).text();
+            
+            if (pageText === '下一页' || pageText === '末页' || $.isNumeric(pageText)) {
+                // 在实际应用中，这里应该加载对应页面的新闻
+                // 这里我们只是模拟加载效果
+                $('.article-list').fadeOut(300, function() {
+                    setTimeout(function() {
+                        $('.article-list').fadeIn(300);
+                    }, 300);
+                    
+                    // 更新分页状态
+                    $('.pagination li').removeClass('active');
+                    if ($.isNumeric(pageText)) {
+                        $(e.target).parent().addClass('active');
+                    }
+                });
+            }
+        });
+        
+        // 新闻标题点击事件
+        $('.article-item-title').click(function(e) {
+            e.preventDefault();
+            var newsTitle = $(this).text();
+            alert('您正在查看：' + newsTitle + '\n在实际应用中，这里将跳转到新闻详情页面。');
+        });
+    });
+    
+    // 动画效果
+    $(document).ready(function() {
+        // 当滚动到元素位置时添加动画类
+        function animateOnScroll() {
+            $('.article-item').each(function() {
+                var elementTop = $(this).offset().top;
+                var elementBottom = elementTop + $(this).outerHeight();
+                var viewportTop = $(window).scrollTop();
+                var viewportBottom = viewportTop + $(window).height();
+                
+                if (elementBottom > viewportTop && elementTop < viewportBottom) {
+                    $(this).addClass('animate__animated animate__fadeInUp');
+                }
+            });
+        }
+        
+        // 初始执行一次
+        animateOnScroll();
+        
+        // 滚动时执行
+        $(window).scroll(function() {
+            animateOnScroll();
+        });
+    });
+</script>
+</body>
+</html>

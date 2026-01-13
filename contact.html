@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=3,minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+    <meta name="renderer" content="webkit" />
+    <meta name="force-rendering" content="webkit" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    
+    <title>联系我们_卫浴风尚科技有限公司</title>
+    <meta name="description" content="卫浴风尚科技有限公司 - 联系我们，获取专业卫浴解决方案咨询，欢迎来电来访" />
+    <meta name="keywords" content="卫浴公司联系方式, 卫浴咨询, 在线留言, 联系我们" />
+
+    <link href="favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+    
+    <style>
+        /* 全局样式 */
+        :root {
+            --primary-color: #1a6b9e;
+            --secondary-color: #0d4c73;
+            --accent-color: #ff9800;
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        a:hover {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 10px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-secondary {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #e68900;
+            border-color: #e68900;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 导航栏样式 */
+        .header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar {
+            padding: 15px 0;
+        }
+        
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .navbar-brand i {
+            font-size: 2rem;
+            margin-right: 10px;
+            color: var(--primary-color);
+        }
+        
+        .navbar-brand span {
+            color: var(--accent-color);
+        }
+        
+        .navbar-nav {
+            margin-left: auto;
+        }
+        
+        .nav-item {
+            margin: 0 5px;
+        }
+        
+        .nav-link {
+            font-weight: 600;
+            color: var(--dark-color) !important;
+            padding: 8px 15px !important;
+            border-radius: 4px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: var(--primary-color) !important;
+            background-color: rgba(26, 107, 158, 0.05);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 15px;
+            right: 15px;
+            height: 2px;
+            background-color: var(--primary-color);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+        
+        .nav-link:hover::after, .nav-link.active::after {
+            transform: scaleX(1);
+        }
+        
+        
+        .navbar-toggler {
+            border: none;
+            padding: 5px 10px;
+        }
+        
+        .navbar-toggler:focus {
+            outline: none;
+            box-shadow: none;
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2826, 107, 158, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        
+        /* 页面横幅 */
+        .page-banner {
+            margin-top: 76px;
+            position: relative;
+            height: 600px;
+            overflow: hidden;
+        }
+        
+        .full-image-wrap {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .full-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .page-banner-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+        }
+        
+        .page-banner-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* 当前位置导航 */
+        .global-position-wrap {
+            background-color: var(--light-color);
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .global-position-body {
+            display: flex;
+            align-items: center;
+        }
+        
+        .global-position-text {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .global-position-text a {
+            color: #666;
+            transition: color 0.3s ease;
+        }
+        
+        .global-position-text a:hover {
+            color: var(--primary-color);
+        }
+        
+        /* 主体内容区域 */
+        .page-body {
+            padding: 60px 0;
+        }
+        
+        .page-with-sidebar {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -15px;
+        }
+        
+        .page-sidebar-wrap {
+            flex: 0 0 30%;
+            max-width: 30%;
+            padding: 0 15px;
+        }
+        
+        .sidebar-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+        
+        .sidebar-card-title {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin: 0;
+        }
+        
+        .sidebar-card-body {
+            padding: 20px;
+        }
+        
+        .sidebar-nav-list {
+            list-style: none;
+        }
+        
+        .sidebar-nav-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .sidebar-nav-item:last-child {
+            border-bottom: none;
+        }
+        
+        .sidebar-nav-item-link {
+            color: #666;
+            font-weight: 600;
+            display: block;
+            transition: all 0.3s ease;
+            position: relative;
+            padding-left: 15px;
+        }
+        
+        .sidebar-nav-item-link:hover, .sidebar-nav-item.active .sidebar-nav-item-link {
+            color: var(--primary-color);
+            padding-left: 20px;
+        }
+        
+        .sidebar-nav-item-link::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            background-color: var(--primary-color);
+            border-radius: 50%;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .sidebar-nav-item-link:hover::before, .sidebar-nav-item.active .sidebar-nav-item-link::before {
+            opacity: 1;
+        }
+        
+        .sidebar-contact-list {
+            list-style: none;
+        }
+        
+        .sidebar-contact-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .sidebar-contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .sidebar-contact-item-title {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        
+        .sidebar-contact-item-value {
+            color: #666;
+        }
+        
+        .page-content-wrap {
+            flex: 0 0 70%;
+            max-width: 70%;
+            padding: 0 15px;
+        }
+        
+        .page-content-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--primary-color);
+            position: relative;
+        }
+        
+        .page-content-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100px;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+        
+        .page-content-body {
+            background-color: white;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        /* 联系信息样式 */
+        .contact-info-section {
+            margin-bottom: 40px;
+        }
+        
+        .contact-info-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .contact-info-item {
+            padding: 20px;
+            background-color: var(--light-color);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info-item:hover {
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .contact-info-item h5 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .contact-info-item p {
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        /* 在线留言表单样式 */
+        .contact-form-section {
+            margin-top: 40px;
+        }
+        
+        .contact-form-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-form {
+            background-color: var(--light-color);
+            padding: 30px;
+            border-radius: 8px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #555;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .form-control:focus {
+            border-color: var(--primary-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(26, 107, 158, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* 地图样式 */
+        .map-section {
+            margin-top: 40px;
+        }
+        
+        .map-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .map-container {
+            height: 400px;
+            background-color: #f5f5f5;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #e9ecef;
+            color: #6c757d;
+        }
+        
+        .map-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        
+        /* 页脚样式 */
+        .footer {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+        
+        .footer-column {
+            padding: 60px 0;
+        }
+        
+        .footer-column-body {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        
+        .footer-nav-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            flex: 1;
+        }
+        
+        .footer-nav {
+            flex: 1;
+            min-width: 200px;
+            margin-bottom: 30px;
+            padding-right: 30px;
+        }
+        
+        .footer-nav-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-nav-item {
+            margin-bottom: 10px;
+        }
+        
+        .footer-nav-link {
+            color: rgba(255, 255, 255, 0.8);
+            transition: all 0.3s ease;
+        }
+        
+        .footer-nav-link:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .footer-qrcode-wrap {
+            flex: 0 0 200px;
+            text-align: center;
+        }
+        
+        .footer-qrcode {
+            max-width: 150px;
+            border-radius: 8px;
+        }
+        
+        .footer-power {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        .footer-power-body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .footer-power-text, .footer-power a {
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0 10px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-power a:hover {
+            color: white;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 992px) {
+            .page-sidebar-wrap {
+                flex: 0 0 100%;
+                max-width: 100%;
+                margin-bottom: 40px;
+            }
+            
+            .page-content-wrap {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            
+            .contact-info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .navbar-nav {
+                text-align: center;
+                padding: 15px 0;
+            }
+            
+            .nav-item {
+                margin: 5px 0;
+            }
+            
+            .page-banner {
+                height: 250px;
+            }
+            
+            .page-banner-title {
+                font-size: 2.2rem;
+            }
+            
+            .page-banner-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .page-content-body {
+                padding: 30px 20px;
+            }
+            
+            .page-content-title {
+                font-size: 1.8rem;
+            }
+            
+            .footer-nav {
+                flex: 0 0 100%;
+                max-width: 100%;
+                text-align: center;
+                padding-right: 0;
+            }
+            
+            .footer-qrcode-wrap {
+                flex: 0 0 100%;
+                max-width: 100%;
+                margin-top: 30px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .page-banner {
+                height: 200px;
+            }
+            
+            .page-banner-title {
+                font-size: 1.8rem;
+            }
+            
+            .page-banner-subtitle {
+                font-size: 1rem;
+            }
+            
+            .page-content-title {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+<div class="single-page sub-page">
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-bath"></i> 卫浴<span>风尚</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">首页</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">关于我们</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">产品中心</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="stock.html">现货库存</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">新闻资讯</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="jobs.html">人才招聘</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="contact.html">联系我们</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- 页面横幅 -->
+    <div class="page-banner">
+        <div class="full-image-wrap">
+            <img src="t2.jpg" alt="联系我们" />
+        </div>
+        <div class="page-banner-content">
+            <h1 class="page-banner-title">联系我们</h1>
+            <p class="page-banner-subtitle">我们期待与您的合作，如有任何疑问或需求，请随时联系我们，我们将竭诚为您服务</p>
+        </div>
+    </div>
+    
+    <!-- 当前位置导航 -->
+    <div class="global-position-wrap">
+        <div class="container">
+            <div class="global-position-body">
+                <div class="global-position-text">
+                    当前位置： <a href='index.html'>首页</a> &gt; <a href='contact.html'>联系我们</a> &gt; <a href='contact.html'>联系方式</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 主体内容 -->
+    <main class="page-body">
+        <div class="container">
+            <div class="page-with-sidebar">
+                <!-- 侧边栏 -->
+                <div class="page-sidebar-wrap">
+                    <div class="sidebar">
+                        <div class="sidebar-nav sidebar-card">
+                            <h2 class="sidebar-nav-title sidebar-card-title">联系我们</h2>
+                            <div class="sidebar-nav-body sidebar-card-body">
+                                <ul class="sidebar-nav-list">
+                                    <li class="sidebar-nav-item active">
+                                        <a class="sidebar-nav-item-link" href="contact.html">联系方式</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#contact-form">在线留言</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#map">地理位置</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="sidebar-contact sidebar-card">
+                            <h2 class="sidebar-contact-title sidebar-card-title">快速联系</h2>
+                            <div class="sidebar-contact-body sidebar-card-body">
+                                <ul class="sidebar-contact-list">
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">客服热线：</span>
+                                        <span class="sidebar-contact-item-value">0755-2688-9971</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">售后专线：</span>
+                                        <span class="sidebar-contact-item-value">0755-2688-9972</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">电子邮箱：</span>
+                                        <span class="sidebar-contact-item-value">info@weiyufengshang.com</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">公司地址：</span>
+                                        <span class="sidebar-contact-item-value">深圳市南山区创新大道智慧广场B座18楼</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">营业时间：</span>
+                                        <span class="sidebar-contact-item-value">周一至周五 9:00-18:00</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 主要内容 -->
+                <div class="page-content-wrap">
+                    <h3 class="page-content-title">联系方式</h3>
+                    <div class="page-content-body">
+                        
+                        <!-- 公司信息 -->
+                        <div class="contact-info-section">
+                            <h4 class="contact-info-title">公司信息</h4>
+                            <div class="contact-info-grid">
+                                <div class="contact-info-item">
+                                    <h5>公司全称</h5>
+                                    <p>卫浴风尚科技有限公司</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>纳税人识别号</h5>
+                                    <p>91440300MA5FXXXXXX</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>公司地址</h5>
+                                    <p>深圳市南山区创新大道智慧广场B座18楼</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>开户银行</h5>
+                                    <p>中国工商银行深圳南山支行</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>银行账号</h5>
+                                    <p>4000 0200 0920 0XXXXXX</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>企业邮箱</h5>
+                                    <p>info@weiyufengshang.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 业务联系 -->
+                        <div class="contact-info-section">
+                            <h4 class="contact-info-title">业务联系</h4>
+                            <div class="contact-info-grid">
+                                <div class="contact-info-item">
+                                    <h5>零售业务咨询</h5>
+                                    <p><i class="fas fa-phone-alt"></i> 0755-2688-9971</p>
+                                    <p><i class="fas fa-envelope"></i> retail@weiyufengshang.com</p>
+                                    <p><i class="fas fa-user"></i> 张经理</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>工程项目咨询</h5>
+                                    <p><i class="fas fa-phone-alt"></i> 0755-2688-9973</p>
+                                    <p><i class="fas fa-envelope"></i> project@weiyufengshang.com</p>
+                                    <p><i class="fas fa-user"></i> 李经理</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>经销商合作</h5>
+                                    <p><i class="fas fa-phone-alt"></i> 0755-2688-9974</p>
+                                    <p><i class="fas fa-envelope"></i> dealer@weiyufengshang.com</p>
+                                    <p><i class="fas fa-user"></i> 王经理</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>设计咨询</h5>
+                                    <p><i class="fas fa-phone-alt"></i> 0755-2688-9975</p>
+                                    <p><i class="fas fa-envelope"></i> design@weiyufengshang.com</p>
+                                    <p><i class="fas fa-user"></i> 陈设计师</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>售后服务</h5>
+                                    <p><i class="fas fa-phone-alt"></i> 0755-2688-9972</p>
+                                    <p><i class="fas fa-envelope"></i> service@weiyufengshang.com</p>
+                                    <p><i class="fas fa-user"></i> 刘主管</p>
+                                </div>
+                                <div class="contact-info-item">
+                                    <h5>采购询价</h5>
+                                    <p><i class="fas fa-phone-alt"></i> 0755-2688-9976</p>
+                                    <p><i class="fas fa-envelope"></i> purchase@weiyufengshang.com</p>
+                                    <p><i class="fas fa-user"></i> 赵主管</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 在线留言表单 -->
+                        <div class="contact-form-section" id="contact-form">
+                            <h4 class="contact-form-title">在线留言</h4>
+                            <form class="contact-form" id="messageForm">
+                                <div class="form-group">
+                                    <label class="form-label" for="name">您的姓名 *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="phone">联系电话 *</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="email">电子邮箱</label>
+                                    <input type="email" class="form-control" id="email" name="email">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="subject">咨询主题</label>
+                                    <select class="form-control" id="subject" name="subject">
+                                        <option value="">请选择咨询主题</option>
+                                        <option value="product">产品咨询</option>
+                                        <option value="price">价格咨询</option>
+                                        <option value="design">设计咨询</option>
+                                        <option value="project">工程项目</option>
+                                        <option value="dealer">经销商合作</option>
+                                        <option value="service">售后服务</option>
+                                        <option value="other">其他</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="message">留言内容 *</label>
+                                    <textarea class="form-control" id="message" name="message" required></textarea>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <button type="submit" class="btn-secondary" style="width: 100%;">提交留言</button>
+                                </div>
+                                
+                                <div class="form-group" style="text-align: center; color: #666; font-size: 0.9rem;">
+                                    <p>我们将在24小时内回复您的留言</p>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- 地图 -->
+                        <div class="map-section" id="map">
+                            <h4 class="map-title">地理位置</h4>
+                            <div class="map-container">
+                                <div class="map-placeholder">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <h5>深圳市南山区创新大道智慧广场B座18楼</h5>
+                                    <p>地铁：2号线科苑站C出口，步行500米</p>
+                                    <p>公交：科技园站、深南科苑立交站</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-column">
+            <div class="container">
+                <div class="footer-column-body">
+                    <div class="footer-nav-wrap">
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">关于我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html">公司简介</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#development">发展历程</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#values">企业文化</a>
+                            </dd>
+                        </dl>
+                        
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">产品中心</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">智能马桶系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">淋浴系统</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">浴缸系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">龙头花洒</a>
+                            </dd>
+                        </dl>
+                        
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">新闻资讯</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">公司动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">行业动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">产品资讯</a>
+                            </dd>
+                        </dl>
+                        
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">联系我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">联系方式</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html#contact-form">在线留言</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="jobs.html">人才招聘</a>
+                            </dd>
+                        </dl>
+                    </div>
+                    
+                    <div class="footer-qrcode-wrap">
+                        <div style="background-color: white; padding: 10px; border-radius: 8px; display: inline-block;">
+                            <i class="fas fa-qrcode fa-5x" style="color: #333;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-size: 0.9rem;">扫描二维码关注我们</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-power">
+            <div class="container">
+                <div class="footer-power-body">
+                    <span class="footer-power-text">Copyright © 卫浴风尚科技有限公司 版权所有</span>
+                    <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank">粤ICP备12345678号</a>
+                    <span class="footer-power-text">技术支持：卫浴风尚技术部</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/language.js"></script>
+
+<script>
+    // 导航栏滚动效果
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 50) {
+            $('.header').css('background-color', 'rgba(255, 255, 255, 0.95)');
+            $('.header').css('box-shadow', '0 5px 20px rgba(0, 0, 0, 0.1)');
+        } else {
+            $('.header').css('background-color', 'white');
+            $('.header').css('box-shadow', '0 2px 10px rgba(0, 0, 0, 0.1)');
+        }
+    });
+    
+    // 语言切换按钮
+    $('#languageSwitch').click(function() {
+        // 这里将调用language.js中的语言切换功能
+        toggleLanguage();
+    });
+    
+    // 当前页面导航高亮
+    $(document).ready(function() {
+        var currentPage = window.location.pathname.split('/').pop();
+        $('.nav-link').each(function() {
+            if ($(this).attr('href') === currentPage) {
+                $(this).addClass('active');
+            } else {
+                $(this).removeClass('active');
+            }
+        });
+        
+        // 侧边栏导航点击事件
+        $('.sidebar-nav-item-link').click(function(e) {
+            if ($(this).attr('href').startsWith('#')) {
+                e.preventDefault();
+                var target = $(this).attr('href');
+                
+                // 更新侧边栏激活状态
+                $('.sidebar-nav-item').removeClass('active');
+                $(this).parent().addClass('active');
+                
+                // 滚动到目标位置
+                $('html, body').animate({
+                    scrollTop: $(target).offset().top - 100
+                }, 500);
+            }
+        });
+    });
+    
+    // 表单提交处理
+    $(document).ready(function() {
+        $('#messageForm').submit(function(e) {
+            e.preventDefault();
+            
+            // 获取表单数据
+            var name = $('#name').val();
+            var phone = $('#phone').val();
+            var email = $('#email').val();
+            var subject = $('#subject').val();
+            var message = $('#message').val();
+            
+            // 简单验证
+            if (!name || !phone || !message) {
+                alert('请填写所有必填字段（姓名、电话、留言内容）');
+                return;
+            }
+            
+            // 显示提交成功消息
+            alert('感谢您的留言！\n\n我们已收到您的信息，将在24小时内与您联系。\n\n如需紧急联系，请直接拨打客服热线：0755-2688-9971');
+            
+            
+            // 重置表单
+            $('#messageForm')[0].reset();
+        });
+    });
+    
+    // 动画效果
+    $(document).ready(function() {
+        // 当滚动到元素位置时添加动画类
+        function animateOnScroll() {
+            $('.contact-info-item, .contact-form, .map-container').each(function() {
+                var elementTop = $(this).offset().top;
+                var elementBottom = elementTop + $(this).outerHeight();
+                var viewportTop = $(window).scrollTop();
+                var viewportBottom = viewportTop + $(window).height();
+                
+                if (elementBottom > viewportTop && elementTop < viewportBottom) {
+                    $(this).addClass('animate__animated animate__fadeInUp');
+                }
+            });
+        }
+        
+        // 初始执行一次
+        animateOnScroll();
+        
+        // 滚动时执行
+        $(window).scroll(function() {
+            animateOnScroll();
+        });
+    });
+</script>
+
+</body>
+</html>

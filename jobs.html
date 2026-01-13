@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=3,minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+    <meta name="renderer" content="webkit" />
+    <meta name="force-rendering" content="webkit" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    
+    <title>人才招聘_卫浴风尚科技有限公司</title>
+    <meta name="description" content="卫浴风尚科技有限公司 - 加入我们，共创卫浴行业美好未来，提供具有竞争力的薪酬福利和职业发展平台" />
+    <meta name="keywords" content="卫浴公司招聘, 卫浴销售, 卫浴设计, 安装工程师, 人才招聘" />
+
+    <link href="favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+    
+    <style>
+        /* 全局样式 */
+        :root {
+            --primary-color: #1a6b9e;
+            --secondary-color: #0d4c73;
+            --accent-color: #ff9800;
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        a:hover {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 10px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 导航栏样式 */
+        .header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar {
+            padding: 15px 0;
+        }
+        
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .navbar-brand i {
+            font-size: 2rem;
+            margin-right: 10px;
+            color: var(--primary-color);
+        }
+        
+        .navbar-brand span {
+            color: var(--accent-color);
+        }
+        
+        .navbar-nav {
+            margin-left: auto;
+        }
+        
+        .nav-item {
+            margin: 0 5px;
+        }
+        
+        .nav-link {
+            font-weight: 600;
+            color: var(--dark-color) !important;
+            padding: 8px 15px !important;
+            border-radius: 4px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: var(--primary-color) !important;
+            background-color: rgba(26, 107, 158, 0.05);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 15px;
+            right: 15px;
+            height: 2px;
+            background-color: var(--primary-color);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+        
+        .nav-link:hover::after, .nav-link.active::after {
+            transform: scaleX(1);
+        }
+        
+        
+        .navbar-toggler {
+            border: none;
+            padding: 5px 10px;
+        }
+        
+        .navbar-toggler:focus {
+            outline: none;
+            box-shadow: none;
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2826, 107, 158, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        
+        /* 页面横幅 */
+        .page-banner {
+            margin-top: 76px;
+            position: relative;
+            height: 600px;
+            overflow: hidden;
+        }
+        
+        .full-image-wrap {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .full-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .page-banner-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+        }
+        
+        .page-banner-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* 当前位置导航 */
+        .global-position-wrap {
+            background-color: var(--light-color);
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .global-position-body {
+            display: flex;
+            align-items: center;
+        }
+        
+        .global-position-text {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .global-position-text a {
+            color: #666;
+            transition: color 0.3s ease;
+        }
+        
+        .global-position-text a:hover {
+            color: var(--primary-color);
+        }
+        
+        /* 主体内容区域 */
+        .page-body {
+            padding: 60px 0;
+            background-color: var(--light-color);
+        }
+        
+        /* 招聘列表样式 */
+        .article-list {
+            list-style: none;
+        }
+        
+        .article-item {
+            background-color: white;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .article-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .article-item-content {
+            padding: 40px;
+        }
+        
+        .article-item-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .article-item-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        .article-item-desc {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+        
+        .article-item-link {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .article-item-link:hover {
+            background-color: var(--secondary-color);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 招聘详情展开样式 */
+        .job-details {
+            margin-top: 20px;
+            padding: 25px;
+            background-color: rgba(26, 107, 158, 0.05);
+            border-radius: 8px;
+            display: none;
+        }
+        
+        .job-details.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .job-details h6 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin: 20px 0 10px;
+            font-weight: 600;
+        }
+        
+        .job-details ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .job-details li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        /* 招聘优势部分 */
+        .jobs-advantages {
+            background-color: white;
+            padding: 60px 0;
+            margin-top: 60px;
+            border-radius: 8px;
+        }
+        
+        .advantages-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .advantages-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .advantage-item {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--light-color);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .advantage-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            background-color: white;
+        }
+        
+        .advantage-icon {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(26, 107, 158, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .advantage-icon i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+        }
+        
+        .advantage-item h4 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .advantage-item p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        /* 分页样式 */
+        .pagination-wrap {
+            margin-top: 50px;
+            text-align: center;
+        }
+        
+        .pagination {
+            display: inline-flex;
+            list-style: none;
+            padding-left: 0;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .pagination li {
+            margin: 0;
+        }
+        
+        .pagination li a, .pagination li span {
+            display: block;
+            padding: 10px 15px;
+            background-color: white;
+            color: #666;
+            border-right: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+        
+        .pagination li:last-child a, .pagination li:last-child span {
+            border-right: none;
+        }
+        
+        .pagination li a:hover {
+            background-color: var(--light-color);
+            color: var(--primary-color);
+        }
+        
+        .pagination li.active span {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+        
+        /* 页脚样式 */
+        .footer {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+        
+        .footer-column {
+            padding: 60px 0;
+        }
+        
+        .footer-column-body {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        
+        .footer-nav-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            flex: 1;
+        }
+        
+        .footer-nav {
+            flex: 1;
+            min-width: 200px;
+            margin-bottom: 30px;
+            padding-right: 30px;
+        }
+        
+        .footer-nav-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-nav-item {
+            margin-bottom: 10px;
+        }
+        
+        .footer-nav-link {
+            color: rgba(255, 255, 255, 0.8);
+            transition: all 0.3s ease;
+        }
+        
+        .footer-nav-link:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .footer-qrcode-wrap {
+            flex: 0 0 200px;
+            text-align: center;
+        }
+        
+        .footer-qrcode {
+            max-width: 150px;
+            border-radius: 8px;
+        }
+        
+        .footer-power {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        .footer-power-body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .footer-power-text, .footer-power a {
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0 10px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-power a:hover {
+            color: white;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 992px) {
+            .advantages-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .navbar-nav {
+                text-align: center;
+                padding: 15px 0;
+            }
+            
+            .nav-item {
+                margin: 5px 0;
+            }
+            
+            .page-banner {
+                height: 250px;
+            }
+            
+            .page-banner-title {
+                font-size: 2.2rem;
+            }
+            
+            .page-banner-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .article-item-content {
+                padding: 30px 20px;
+            }
+            
+            .advantages-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-nav {
+                flex: 0 0 100%;
+                max-width: 100%;
+                text-align: center;
+                padding-right: 0;
+            }
+            
+            .footer-qrcode-wrap {
+                flex: 0 0 100%;
+                max-width: 100%;
+                margin-top: 30px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .page-banner {
+                height: 200px;
+            }
+            
+            .page-banner-title {
+                font-size: 1.8rem;
+            }
+            
+            .page-banner-subtitle {
+                font-size: 1rem;
+            }
+            
+            .pagination li a, .pagination li span {
+                padding: 8px 12px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+<div class="article-page sub-page">
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-bath"></i> 卫浴<span>风尚</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">首页</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">关于我们</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">产品中心</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="stock.html">现货库存</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">新闻资讯</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="jobs.html">人才招聘</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">联系我们</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- 页面横幅 -->
+    <div class="page-banner">
+        <div class="full-image-wrap">
+            <img src="t2.jpg" alt="人才招聘" />
+        </div>
+        <div class="page-banner-content">
+            <h1 class="page-banner-title">人才招聘</h1>
+            <p class="page-banner-subtitle">加入卫浴风尚，共创卫浴行业美好未来，我们提供具有竞争力的薪酬福利和广阔的职业发展平台</p>
+        </div>
+    </div>
+    
+    <!-- 当前位置导航 -->
+    <div class="global-position-wrap">
+        <div class="container">
+            <div class="global-position-body">
+                <div class="global-position-text">
+                    当前位置： <a href='index.html'>首页</a> &gt; <a href='jobs.html'>人才招聘</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 主体内容 -->
+    <main class="page-body">
+        <div class="container">
+            <ul class="article-list">
+                <!-- 招聘职位1 -->
+                <li class="article-item">
+                    <div class="article-item-content article-item-content-zp">
+                        <h5 class="article-item-title">卫浴销售经理</h5>
+                        <p class="article-item-desc">负责公司卫浴产品销售，开拓新客户资源，维护现有客户关系，完成销售目标。需要具备良好的沟通能力和市场开拓能力，熟悉卫浴行业者优先。</p>
+                        <a class="article-item-link" href="javascript:void(0);" onclick="toggleJobDetails(1)">查看更多</a>
+                        
+                        <div class="job-details" id="jobDetails1">
+                            <h6>岗位职责：</h6>
+                            <ul>
+                                <li>负责卫浴产品的市场推广与销售工作，完成公司分配的销售任务</li>
+                                <li>开拓新客户资源，维护现有客户关系，建立客户档案</li>
+                                <li>了解客户需求，提供专业的卫浴产品解决方案</li>
+                                <li>收集市场信息，分析竞争对手动态，制定销售策略</li>
+                                <li>参与销售合同的谈判与签订，跟进订单执行情况</li>
+                                <li>协调内外部资源，解决客户在产品使用过程中的问题</li>
+                            </ul>
+                            
+                            <h6>任职要求：</h6>
+                            <ul>
+                                <li>大专及以上学历，市场营销、商务管理或相关专业</li>
+                                <li>3年以上销售工作经验，有卫浴、建材行业销售经验者优先</li>
+                                <li>具备良好的沟通能力、谈判技巧和客户服务意识</li>
+                                <li>具有较强的市场开拓能力和客户关系维护能力</li>
+                                <li>能适应出差，有团队合作精神，抗压能力强</li>
+                                <li>熟练使用Office办公软件及CRM系统</li>
+                            </ul>
+                            
+                            <h6>薪资待遇：</h6>
+                            <ul>
+                                <li>底薪+提成+奖金，年薪10-30万</li>
+                                <li>五险一金，带薪年假，节日福利</li>
+                                <li>定期培训，良好的职业发展通道</li>
+                                <li>团队建设活动，年度旅游</li>
+                            </ul>
+                            
+                            <button class="btn-primary" style="margin-top: 20px;" onclick="applyJob('卫浴销售经理')">立即申请</button>
+                        </div>
+                    </div>
+                </li>
+                
+                <!-- 招聘职位2 -->
+                <li class="article-item">
+                    <div class="article-item-content article-item-content-zp">
+                        <h5 class="article-item-title">卫浴设计师</h5>
+                        <p class="article-item-desc">负责卫浴空间方案设计，根据客户需求提供专业的卫浴设计方案，包括产品选型、布局规划和效果图制作。需要具备良好的审美能力和设计软件操作能力。</p>
+                        <a class="article-item-link" href="javascript:void(0);" onclick="toggleJobDetails(2)">查看更多</a>
+                        
+                        <div class="job-details" id="jobDetails2">
+                            <h6>岗位职责：</h6>
+                            <ul>
+                                <li>根据客户需求，设计卫浴空间方案，提供专业的卫浴产品搭配建议</li>
+                                <li>使用设计软件制作卫浴空间效果图、施工图</li>
+                                <li>与销售团队配合，为客户提供技术支持和设计方案讲解</li>
+                                <li>参与项目现场勘查，了解现场情况，优化设计方案</li>
+                                <li>跟踪设计方案的落地执行，解决施工过程中的技术问题</li>
+                                <li>收集行业设计趋势，不断优化设计理念和方案</li>
+                            </ul>
+                            
+                            <h6>任职要求：</h6>
+                            <ul>
+                                <li>大专及以上学历，室内设计、环境艺术设计或相关专业</li>
+                                <li>2年以上室内设计或卫浴设计工作经验</li>
+                                <li>熟练使用AutoCAD、3D Max、SketchUp、Photoshop等设计软件</li>
+                                <li>具备良好的审美能力，对色彩、材质、空间有敏锐的感知力</li>
+                                <li>了解卫浴产品特性和安装要求</li>
+                                <li>有良好的沟通能力和团队协作精神</li>
+                            </ul>
+                            
+                            <h6>薪资待遇：</h6>
+                            <ul>
+                                <li>月薪8000-15000元+项目提成</li>
+                                <li>五险一金，带薪年假，节日福利</li>
+                                <li>专业培训，设计软件技能提升</li>
+                                <li>参与行业展会，拓展设计视野</li>
+                                <li>舒适的工作环境和设计工作室</li>
+                            </ul>
+                            
+                            <button class="btn-primary" style="margin-top: 20px;" onclick="applyJob('卫浴设计师')">立即申请</button>
+                        </div>
+                    </div>
+                </li>
+                
+                <!-- 招聘职位3 -->
+                <li class="article-item">
+                    <div class="article-item-content article-item-content-zp">
+                        <h5 class="article-item-title">安装工程师</h5>
+                        <p class="article-item-desc">负责卫浴产品的安装、调试和售后维修工作，确保产品安装质量，解决客户使用过程中的技术问题。需要具备良好的动手能力和服务意识。</p>
+                        <a class="article-item-link" href="javascript:void(0);" onclick="toggleJobDetails(3)">查看更多</a>
+                        
+                        <div class="job-details" id="jobDetails3">
+                            <h6>岗位职责：</h6>
+                            <ul>
+                                <li>负责智能马桶、淋浴系统、浴缸等卫浴产品的安装与调试</li>
+                                <li>按照安装规范和要求，确保安装质量和进度</li>
+                                <li>为客户提供产品使用指导，解答技术问题</li>
+                                <li>处理产品售后维修和保养工作</li>
+                                <li>收集安装过程中的问题，反馈给相关部门进行改进</li>
+                                <li>维护安装工具和设备，确保工作安全</li>
+                            </ul>
+                            
+                            <h6>任职要求：</h6>
+                            <ul>
+                                <li>中专及以上学历，机电、给排水或相关专业</li>
+                                <li>2年以上卫浴产品安装或相关工作经验</li>
+                                <li>熟悉卫浴产品安装流程和技术要求</li>
+                                <li>具备基本的水电知识和操作技能</li>
+                                <li>有良好的服务意识和沟通能力</li>
+                                <li>能适应外出作业，有驾驶证者优先</li>
+                            </ul>
+                            
+                            <h6>薪资待遇：</h6>
+                            <ul>
+                                <li>月薪6000-12000元+安装提成</li>
+                                <li>五险一金，交通补贴，通讯补贴</li>
+                                <li>带薪培训，技能提升机会</li>
+                                <li>提供安装工具和工作服装</li>
+                                <li>定期体检，意外伤害保险</li>
+                            </ul>
+                            
+                            <button class="btn-primary" style="margin-top: 20px;" onclick="applyJob('安装工程师')">立即申请</button>
+                        </div>
+                    </div>
+                </li>
+                
+                <!-- 招聘职位4 -->
+                <li class="article-item">
+                    <div class="article-item-content article-item-content-zp">
+                        <h5 class="article-item-title">客服专员</h5>
+                        <p class="article-item-desc">负责客户咨询、订单处理、售后问题解答等工作，维护客户关系，提升客户满意度。需要具备良好的沟通能力和服务意识。</p>
+                        <a class="article-item-link" href="javascript:void(0);" onclick="toggleJobDetails(4)">查看更多</a>
+                        
+                        <div class="job-details" id="jobDetails4">
+                            <h6>岗位职责：</h6>
+                            <ul>
+                                <li>接听客户咨询电话，解答产品相关问题</li>
+                                <li>处理客户订单，跟踪订单执行情况</li>
+                                <li>处理客户投诉和建议，协调解决售后问题</li>
+                                <li>维护客户档案，定期回访客户，提升客户满意度</li>
+                                <li>收集客户需求，反馈给相关部门</li>
+                                <li>协助销售团队进行客户关系维护</li>
+                            </ul>
+                            
+                            <h6>任职要求：</h6>
+                            <ul>
+                                <li>大专及以上学历，专业不限</li>
+                                <li>1年以上客服或相关工作经验</li>
+                                <li>普通话标准，具备良好的沟通能力和服务意识</li>
+                                <li>熟悉办公软件操作，有CRM系统使用经验者优先</li>
+                                <li>工作耐心细致，有较强的抗压能力</li>
+                                <li>有卫浴行业客服经验者优先</li>
+                            </ul>
+                            
+                            <h6>薪资待遇：</h6>
+                            <ul>
+                                <li>月薪5000-8000元+绩效奖金</li>
+                                <li>五险一金，带薪年假，节日福利</li>
+                                <li>专业培训，职业发展机会</li>
+                                <li>舒适的工作环境，团队氛围融洽</li>
+                                <li>定期团队建设活动</li>
+                            </ul>
+                            
+                            <button class="btn-primary" style="margin-top: 20px;" onclick="applyJob('客服专员')">立即申请</button>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- 招聘优势部分 -->
+        <div class="jobs-advantages">
+            <div class="container">
+                <h3 class="advantages-title">加入我们的优势</h3>
+                <div class="advantages-grid">
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <h4>有竞争力的薪酬</h4>
+                        <p>提供行业内有竞争力的薪酬待遇，包括基本工资、绩效奖金、项目提成等，确保员工的劳动价值得到合理回报。</p>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>职业发展通道</h4>
+                        <p>为员工提供清晰的职业发展路径和晋升机会，定期进行专业技能培训，帮助员工实现个人职业目标。</p>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4>完善的福利保障</h4>
+                        <p>提供五险一金、带薪年假、节日福利、定期体检等完善的福利保障，关注员工的身心健康和工作生活平衡。</p>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>团队氛围融洽</h4>
+                        <p>营造开放、包容、互助的团队氛围，定期组织团队建设活动，增强团队凝聚力和归属感。</p>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>专业培训体系</h4>
+                        <p>建立完善的培训体系，包括新员工入职培训、专业技能培训、管理能力培训等，助力员工成长。</p>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>行业领先平台</h4>
+                        <p>依托公司在卫浴行业的领先地位和资源优势，为员工提供广阔的发展平台和行业视野。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 分页 -->
+        <div class="pagination-wrap">
+            <div class="container">
+                <ul class="pagination">
+                    <li class="active"><span>1</span></li>
+                    <li><a href="#">2</a></li>
+                    <li><a href="#">3</a></li>
+                    <li><a href="#">下一页</a></li>
+                    <li><a href="#">末页</a></li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-column">
+            <div class="container">
+                <div class="footer-column-body">
+                    <div class="footer-nav-wrap">
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">关于我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html">公司简介</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#development">发展历程</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#values">企业文化</a>
+                            </dd>
+                        </dl>
+                        
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">产品中心</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">智能马桶系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">淋浴系统</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">浴缸系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">龙头花洒</a>
+                            </dd>
+                        </dl>
+                        
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">新闻资讯</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">公司动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">行业动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">产品资讯</a>
+                            </dd>
+                        </dl>
+                        
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">联系我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">联系方式</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">在线留言</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="jobs.html">人才招聘</a>
+                            </dd>
+                        </dl>
+                    </div>
+                    
+                    <div class="footer-qrcode-wrap">
+                        <div style="background-color: white; padding: 10px; border-radius: 8px; display: inline-block;">
+                            <i class="fas fa-qrcode fa-5x" style="color: #333;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-size: 0.9rem;">扫描二维码关注我们</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-power">
+            <div class="container">
+                <div class="footer-power-body">
+                    <span class="footer-power-text">Copyright © 卫浴风尚科技有限公司 版权所有</span>
+                    <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank">粤ICP备12345678号</a>
+                    <span class="footer-power-text">技术支持：卫浴风尚技术部</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/language.js"></script>
+
+<script>
+    // 导航栏滚动效果
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 50) {
+            $('.header').css('background-color', 'rgba(255, 255, 255, 0.95)');
+            $('.header').css('box-shadow', '0 5px 20px rgba(0, 0, 0, 0.1)');
+        } else {
+            $('.header').css('background-color', 'white');
+            $('.header').css('box-shadow', '0 2px 10px rgba(0, 0, 0, 0.1)');
+        }
+    });
+    
+    // 语言切换按钮
+    $('#languageSwitch').click(function() {
+        // 这里将调用language.js中的语言切换功能
+        toggleLanguage();
+    });
+    
+    // 招聘详情展开/收起功能
+    function toggleJobDetails(jobId) {
+        var details = $('#jobDetails' + jobId);
+        
+        // 如果当前已经是展开状态，则收起
+        if (details.hasClass('active')) {
+            details.removeClass('active');
+            // 更新按钮文本
+            $(event.target).text('查看更多');
+        } else {
+            // 收起其他所有展开的详情
+            $('.job-details').removeClass('active');
+            $('.article-item-link').text('查看更多');
+            
+            // 展开当前详情
+            details.addClass('active');
+            // 更新按钮文本
+            $(event.target).text('收起详情');
+            
+            // 滚动到详情位置
+            $('html, body').animate({
+                scrollTop: details.offset().top - 100
+            }, 500);
+        }
+    }
+    
+    // 职位申请功能
+    function applyJob(jobTitle) {
+        alert('感谢您申请' + jobTitle + '职位！\n\n我们已收到您的申请意向，人力资源部将在3个工作日内与您联系。\n\n您也可以将简历发送至：hr@weiyufengshang.com');
+        
+        // 在实际应用中，这里可以跳转到申请表单页面
+        // window.location.href = 'apply.html?job=' + encodeURIComponent(jobTitle);
+    }
+    
+    // 当前页面导航高亮
+    $(document).ready(function() {
+        var currentPage = window.location.pathname.split('/').pop();
+        $('.nav-link').each(function() {
+            if ($(this).attr('href') === currentPage) {
+                $(this).addClass('active');
+            } else {
+                $(this).removeClass('active');
+            }
+        });
+    });
+    
+    // 分页点击事件
+    $(document).ready(function() {
+        $('.pagination a').click(function(e) {
+            e.preventDefault();
+            var pageText = $(this).text();
+            
+            if (pageText === '下一页' || pageText === '末页' || $.isNumeric(pageText)) {
+                // 在实际应用中，这里应该加载对应页面的招聘信息
+                // 这里我们只是模拟加载效果
+                $('.article-list').fadeOut(300, function() {
+                    setTimeout(function() {
+                        $('.article-list').fadeIn(300);
+                    }, 300);
+                    
+                    // 更新分页状态
+                    $('.pagination li').removeClass('active');
+                    if ($.isNumeric(pageText)) {
+                        $(e.target).parent().addClass('active');
+                    }
+                });
+            }
+        });
+    });
+    
+    // 动画效果
+    $(document).ready(function() {
+        // 当滚动到元素位置时添加动画类
+        function animateOnScroll() {
+            $('.article-item, .advantage-item').each(function() {
+                var elementTop = $(this).offset().top;
+                var elementBottom = elementTop + $(this).outerHeight();
+                var viewportTop = $(window).scrollTop();
+                var viewportBottom = viewportTop + $(window).height();
+                
+                if (elementBottom > viewportTop && elementTop < viewportBottom) {
+                    $(this).addClass('animate__animated animate__fadeInUp');
+                }
+            });
+        }
+        
+        // 初始执行一次
+        animateOnScroll();
+        
+        // 滚动时执行
+        $(window).scroll(function() {
+            animateOnScroll();
+        });
+    });
+</script>
+
+</body>
+</html>

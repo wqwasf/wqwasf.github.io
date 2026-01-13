@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=3,minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+    <meta name="renderer" content="webkit" />
+    <meta name="force-rendering" content="webkit" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    
+<title>关于我们_卫浴风尚科技有限公司</title>
+<meta name="description" content="卫浴风尚科技有限公司 - 专业卫浴解决方案供应商，提供高端卫浴产品与设计方案" />
+<meta name="keywords" content="卫浴公司, 卫浴风尚, 关于我们, 公司简介, 企业文化" />
+
+<link href="favicon.ico" rel="shortcut icon" type="image/x-icon" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+<style>
+    /* 全局样式 */
+    :root {
+        --primary-color: #1a6b9e;
+        --secondary-color: #0d4c73;
+        --accent-color: #ff9800;
+        --light-color: #f8f9fa;
+        --dark-color: #343a40;
+    }
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+        color: #333;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+    
+    .container {
+        max-width: 1200px;
+    }
+    
+    a {
+        color: var(--primary-color);
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    
+    a:hover {
+        color: var(--secondary-color);
+        text-decoration: none;
+    }
+    
+    .btn-primary {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        padding: 10px 25px;
+        border-radius: 4px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+        background-color: var(--secondary-color);
+        border-color: var(--secondary-color);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* 导航栏样式 */
+    .header {
+        background-color: white;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: all 0.3s ease;
+    }
+    
+    .navbar {
+        padding: 15px 0;
+    }
+    
+    .navbar-brand {
+        display: flex;
+        align-items: center;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--primary-color);
+    }
+    
+    .navbar-brand i {
+        font-size: 2rem;
+        margin-right: 10px;
+        color: var(--primary-color);
+    }
+    
+    .navbar-brand span {
+        color: var(--accent-color);
+    }
+    
+    .navbar-nav {
+        margin-left: auto;
+    }
+    
+    .nav-item {
+        margin: 0 5px;
+    }
+    
+    .nav-link {
+        font-weight: 600;
+        color: var(--dark-color) !important;
+        padding: 8px 15px !important;
+        border-radius: 4px;
+        position: relative;
+        transition: all 0.3s ease;
+    }
+    
+    .nav-link:hover, .nav-link.active {
+        color: var(--primary-color) !important;
+        background-color: rgba(26, 107, 158, 0.05);
+    }
+    
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 15px;
+        right: 15px;
+        height: 2px;
+        background-color: var(--primary-color);
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+    }
+    
+    .nav-link:hover::after, .nav-link.active::after {
+        transform: scaleX(1);
+    }
+    
+    .navbar-toggler {
+        border: none;
+        padding: 5px 10px;
+    }
+    
+    .navbar-toggler:focus {
+        outline: none;
+        box-shadow: none;
+    }
+    
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2826, 107, 158, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    
+    /* 页面横幅 */
+    .page-banner {
+        margin-top: 76px;
+        position: relative;
+        height: 600px;
+        overflow: hidden;
+    }
+    
+    .full-image-wrap {
+        width: 100%;
+        height: 100%;
+        position: relative;
+    }
+    
+    .full-image-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .page-banner-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 20px;
+    }
+    
+    .page-banner-title {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    }
+    
+    .page-banner-subtitle {
+        font-size: 1.2rem;
+        max-width: 800px;
+        margin: 0 auto;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    }
+    
+    /* 当前位置导航 */
+    .global-position-wrap {
+        background-color: var(--light-color);
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .global-position-body {
+        display: flex;
+        align-items: center;
+    }
+    
+    .global-position-text {
+        color: #666;
+        font-size: 0.95rem;
+    }
+    
+    .global-position-text a {
+        color: #666;
+        transition: color 0.3s ease;
+    }
+    
+    .global-position-text a:hover {
+        color: var(--primary-color);
+    }
+    
+    /* 主体内容区域 */
+    .page-body {
+        padding: 60px 0;
+    }
+    
+    .page-with-sidebar {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -15px;
+    }
+    
+    .page-sidebar-wrap {
+        flex: 0 0 25%;
+        max-width: 25%;
+        padding: 0 15px;
+    }
+    
+    .sidebar-card {
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 30px;
+    }
+    
+    .sidebar-card-title {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 20px;
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin: 0;
+    }
+    
+    .sidebar-card-body {
+        padding: 20px;
+    }
+    
+    .sidebar-nav-list {
+        list-style: none;
+    }
+    
+    .sidebar-nav-item {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .sidebar-nav-item:last-child {
+        border-bottom: none;
+    }
+    
+    .sidebar-nav-item-link {
+        color: #666;
+        font-weight: 600;
+        display: block;
+        transition: all 0.3s ease;
+        position: relative;
+        padding-left: 15px;
+    }
+    
+    .sidebar-nav-item-link:hover, .sidebar-nav-item.active .sidebar-nav-item-link {
+        color: var(--primary-color);
+        padding-left: 20px;
+    }
+    
+    .sidebar-nav-item-link::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 6px;
+        height: 6px;
+        background-color: var(--primary-color);
+        border-radius: 50%;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    
+    .sidebar-nav-item-link:hover::before, .sidebar-nav-item.active .sidebar-nav-item-link::before {
+        opacity: 1;
+    }
+    
+    .sidebar-contact-list {
+        list-style: none;
+    }
+    
+    .sidebar-contact-item {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .sidebar-contact-item:last-child {
+        border-bottom: none;
+    }
+    
+    .sidebar-contact-item-title {
+        font-weight: 600;
+        color: var(--primary-color);
+        margin-bottom: 5px;
+    }
+    
+    .sidebar-contact-item-value {
+        color: #666;
+    }
+    
+    .page-content-wrap {
+        flex: 0 0 75%;
+        max-width: 75%;
+        padding: 0 15px;
+    }
+    
+    .page-content-title {
+        font-size: 2.2rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 30px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid var(--primary-color);
+        position: relative;
+    }
+    
+    .page-content-title::after {
+        content: '';
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 100px;
+        height: 2px;
+        background-color: var(--accent-color);
+    }
+    
+    .page-content-body {
+        background-color: white;
+        border-radius: 8px;
+        padding: 40px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .page-content-body p {
+        margin-bottom: 20px;
+        line-height: 1.8;
+        color: #555;
+        text-indent: 2em;
+    }
+    
+    /* 公司发展历程 */
+    .timeline-section {
+        margin: 200px 0;
+    }
+    
+    .timeline-title {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 30px;
+        text-align: center;
+        position: relative;
+        padding-bottom: 15px;
+    }
+    
+    .timeline-title::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 3px;
+        background-color: var(--accent-color);
+    }
+    
+    .timeline {
+        position: relative;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+    
+    .timeline::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 4px;
+        background-color: var(--primary-color);
+    }
+    
+    .timeline-item {
+        position: relative;
+        margin-bottom: 50px;
+        display: flex;
+        align-items: flex-start;
+    }
+    
+    .timeline-item:nth-child(odd) {
+        flex-direction: row-reverse;
+    }
+    
+    .timeline-content {
+        background-color: white;
+        border-radius: 8px;
+        padding: 25px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        width: calc(50% - 40px);
+        position: relative;
+    }
+    
+    .timeline-item:nth-child(even) .timeline-content {
+        margin-left: auto;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-content {
+        margin-right: auto;
+    }
+    
+    .timeline-year {
+        position: absolute;
+        top: 0;
+        background-color: var(--primary-color);
+        color: white;
+        padding: 8px 20px;
+        border-radius: 20px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        z-index: 10;
+    }
+    
+    .timeline-item:nth-child(even) .timeline-year {
+        right: -80px;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-year {
+        left: -80px;
+    }
+    
+    .timeline-content h4 {
+        font-size: 1.4rem;
+        color: var(--primary-color);
+        margin-bottom: 15px;
+        padding-top: 10px;
+    }
+    
+    .timeline-content p {
+        color: #666;
+        line-height: 1.7;
+        margin-bottom: 0;
+        text-indent: 0;
+    }
+    
+    /* 公司价值观 */
+    .values-section {
+        background-color: var(--light-color);
+        padding: 60px 0;
+        margin-top: 60px;
+        border-radius: 8px;
+    }
+    
+    .values-title {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 40px;
+        text-align: center;
+        position: relative;
+        padding-bottom: 15px;
+    }
+    
+    .values-title::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 3px;
+        background-color: var(--accent-color);
+    }
+    
+    .values-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+    }
+    
+    .value-item {
+        text-align: center;
+        padding: 30px 20px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease;
+    }
+    
+    .value-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .value-icon {
+        width: 80px;
+        height: 80px;
+        background-color: rgba(26, 107, 158, 0.1);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+    }
+    
+    .value-icon i {
+        font-size: 2.5rem;
+        color: var(--primary-color);
+    }
+    
+    .value-item h4 {
+        font-size: 1.3rem;
+        color: var(--primary-color);
+        margin-bottom: 15px;
+    }
+    
+    .value-item p {
+        color: #666;
+        line-height: 1.6;
+        text-indent: 0;
+    }
+    
+    /* 页脚样式 */
+    .footer {
+        background-color: var(--secondary-color);
+        color: white;
+    }
+    
+    .footer-column {
+        padding: 60px 0;
+    }
+    
+    .footer-column-body {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    
+    .footer-nav-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        flex: 1;
+    }
+    
+    .footer-nav {
+        flex: 1;
+        min-width: 200px;
+        margin-bottom: 30px;
+        padding-right: 30px;
+    }
+    
+    .footer-nav-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: white;
+    }
+    
+    .footer-nav-item {
+        margin-bottom: 10px;
+    }
+    
+    .footer-nav-link {
+        color: rgba(255, 255, 255, 0.8);
+        transition: all 0.3s ease;
+    }
+    
+    .footer-nav-link:hover {
+        color: white;
+        padding-left: 5px;
+    }
+    
+    .footer-qrcode-wrap {
+        flex: 0 0 200px;
+        text-align: center;
+    }
+    
+    .footer-qrcode {
+        max-width: 150px;
+        border-radius: 8px;
+    }
+    
+    .footer-power {
+        background-color: rgba(0, 0, 0, 0.2);
+        padding: 20px 0;
+        text-align: center;
+    }
+    
+    .footer-power-body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    
+    .footer-power-text, .footer-power a {
+        color: rgba(255, 255, 255, 0.8);
+        margin: 0 10px;
+        font-size: 0.9rem;
+    }
+    
+    .footer-power a:hover {
+        color: white;
+    }
+    
+    /* 响应式设计 */
+    @media (max-width: 992px) {
+        .page-sidebar-wrap {
+            flex: 0 0 100%;
+            max-width: 100%;
+            margin-bottom: 40px;
+        }
+        
+        .page-content-wrap {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+        
+        .values-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .timeline::before {
+            left: 30px;
+        }
+        
+        .timeline-item, .timeline-item:nth-child(odd) {
+            flex-direction: row;
+        }
+        
+        .timeline-content {
+            width: calc(100% - 100px);
+            margin-left: 100px !important;
+            margin-right: 0 !important;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-year, 
+        .timeline-item:nth-child(odd) .timeline-year {
+            left: 0;
+            right: auto;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .navbar-nav {
+            text-align: center;
+            padding: 15px 0;
+        }
+        
+        .nav-item {
+            margin: 5px 0;
+        }
+        
+        .page-banner {
+            height: 600px;
+        }
+        
+        .page-banner-title {
+            font-size: 2.2rem;
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1.1rem;
+        }
+        
+        .page-content-body {
+            padding: 30px 20px;
+        }
+        
+        .page-content-title {
+            font-size: 1.8rem;
+        }
+        
+        .values-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .footer-nav {
+            flex: 0 0 100%;
+            max-width: 100%;
+            text-align: center;
+            padding-right: 0;
+        }
+        
+        .footer-qrcode-wrap {
+            flex: 0 0 100%;
+            max-width: 100%;
+            margin-top: 30px;
+        }
+    }
+    
+    @media (max-width: 576px) {
+        .page-banner {
+            height: 200px;
+        }
+        
+        .page-banner-title {
+            font-size: 1.8rem;
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1rem;
+        }
+        
+        .page-content-title {
+            font-size: 1.6rem;
+        }
+        
+        .timeline::before {
+            left: 20px;
+        }
+        
+        .timeline-content {
+            width: calc(100% - 60px);
+            margin-left: 60px !important;
+        }
+        
+        .timeline-year {
+            padding: 6px 15px;
+            font-size: 1rem;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-year, 
+        .timeline-item:nth-child(odd) .timeline-year {
+            left: -50px;
+        }
+    }
+</style>
+</head>
+<body>
+<div class="single-page sub-page">
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-bath"></i> 卫浴<span>风尚</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">首页</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="about.html">关于我们</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">产品中心</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="stock.html">现货库存</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">新闻资讯</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="jobs.html">人才招聘</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">联系我们</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- 页面横幅 -->
+    <div class="page-banner">
+        <div class="full-image-wrap">
+            <img src="t1.jpg" alt="关于我们" />
+        </div>
+        <div class="page-banner-content">
+            <h1 class="page-banner-title">关于我们</h1>
+            <p class="page-banner-subtitle">卫浴风尚科技有限公司 - 专业卫浴解决方案供应商，致力于创造舒适、美观、实用的卫浴空间</p>
+        </div>
+    </div>
+    
+    <!-- 当前位置导航 -->
+    <div class="global-position-wrap">
+        <div class="container">
+            <div class="global-position-body">
+                <div class="global-position-text">
+                    当前位置： <a href='index.html' class=''>首页</a> &gt; <a href='about.html' class=''>关于我们</a> &gt; <a href='about.html'>公司简介</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 主体内容 -->
+    <main class="page-body">
+        <div class="container">
+            <div class="page-with-sidebar">
+                <!-- 侧边栏 -->
+                <div class="page-sidebar-wrap">
+                    <div class="sidebar">
+                        <div class="sidebar-nav sidebar-card">
+                            <h2 class="sidebar-nav-title sidebar-card-title">关于我们</h2>
+                            <div class="sidebar-nav-body sidebar-card-body">
+                                <ul class="sidebar-nav-list">
+                                    <li class="sidebar-nav-item active">
+                                        <a class="sidebar-nav-item-link" href="about.html">公司简介</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#development">发展历程</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#values">企业文化</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#mission">使命愿景</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="sidebar-contact sidebar-card">
+                            <h2 class="sidebar-contact-title sidebar-card-title">联系我们</h2>
+                            <div class="sidebar-contact-body sidebar-card-body">
+                                <ul class="sidebar-contact-list">
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">联系电话：</span>
+                                        <span class="sidebar-contact-item-value">0755-2688-9971</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">联系邮箱：</span>
+                                        <span class="sidebar-contact-item-value">info@weiyufengshang.com</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">公司地址：</span>
+                                        <span class="sidebar-contact-item-value">深圳市南山区创新大道智慧广场B座18楼</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">营业时间：</span>
+                                        <span class="sidebar-contact-item-value">周一至周五 9:00-18:00</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 主要内容 -->
+                <div class="page-content-wrap">
+                    <h3 class="page-content-title">公司简介</h3>
+                    <div class="page-content-body">
+                        <p>卫浴风尚科技有限公司诞生于中国最具创新活力的城市——深圳，是一家专业从事高端卫浴产品代理销售、卫浴空间设计与系统集成服务的现代化企业。公司致力于引进国际先进卫浴技术与产品，以优质的工程服务、创新的设计方案服务客户。</p>
+                        
+                        <p>卫浴风尚伴随着中国的经济改革和城市化进程逐步成长壮大，与多个国际著名卫浴品牌公司有着友好的合作，提供的产品广泛应用于高端住宅、星级酒店、商业综合体、医疗机构和公共设施等领域。卫浴风尚已与国内外300多家地产开发商、装修公司签订了长期技术服务或产品供应合同，拥有100多家合作伙伴和分销商，销售服务网络覆盖全国主要城市，为客户提供业务咨询、产品选型、空间设计、技术支持及售后维护等全程服务。</p>
+                        
+                        <p>卫浴风尚在上海、北京、广州都设有分支机构，并在德国设立欧洲设计中心，紧跟国际卫浴设计潮流，为中国消费者带来全球前沿的卫浴解决方案。</p>
+                        
+                        <p>卫浴风尚将秉承"专业、创新、诚信、发展"的经营理念，发扬"敬业、创新、超越、奉献"的企业精神，为客户节约成本，提高采购效率，提供100%原装正品，真正做到了让客户服务满意，采购放心。将"卫浴风尚"建设成具有国际竞争力的专业卫浴工程服务商、代理商，竭诚与国内众企业商家双赢合作，共同发展，共创辉煌！</p>
+                    </div>
+                    
+                    <!-- 公司发展历程 -->
+                    <div class="timeline-section" id="development">
+                        <h3 class="timeline-title">发展历程</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <div class="timeline-year">2010年</div>
+                                    <h4>公司成立</h4>
+                                    <p>卫浴风尚科技有限公司在深圳成立，专注于高端卫浴产品代理销售，与科勒、TOTO等国际品牌建立合作关系。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <div class="timeline-year">2012年</div>
+                                    <h4>业务拓展</h4>
+                                    <p>公司业务拓展至卫浴空间设计与系统集成服务，成立专业设计团队，为客户提供个性化卫浴解决方案。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <div class="timeline-year">2015年</div>
+                                    <h4>全国布局</h4>
+                                    <p>在上海、北京、广州设立分支机构，销售服务网络覆盖全国主要城市，与100多家合作伙伴建立合作关系。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <div class="timeline-year">2018年</div>
+                                    <h4>欧洲设计中心</h4>
+                                    <p>在德国设立欧洲设计中心，引进国际先进卫浴设计理念，产品线扩展至智能卫浴系统。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <div class="timeline-year">2022年</div>
+                                    <h4>数字化转型</h4>
+                                    <p>启动数字化转型战略，建立线上展厅和虚拟设计平台，为客户提供更便捷的选品和设计体验。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 公司价值观 -->
+                    <div class="values-section" id="values">
+                        <h3 class="values-title">企业文化</h3>
+                        <div class="values-grid">
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h4>客户至上</h4>
+                                <p>始终以客户需求为导向，提供超越期望的产品与服务，与客户建立长期信任关系。</p>
+                            </div>
+                            
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <h4>创新引领</h4>
+                                <p>持续关注行业发展趋势，引进创新产品与技术解决方案，引领卫浴设计新潮流。</p>
+                            </div>
+                            
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <h4>品质卓越</h4>
+                                <p>严格把控产品质量，确保每一件产品都符合最高标准，为客户提供可靠保障。</p>
+                            </div>
+                            
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-hands-helping"></i>
+                                </div>
+                                <h4>合作共赢</h4>
+                                <p>与合作伙伴建立长期稳定的合作关系，共同成长与发展，创造共享价值。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 使命愿景 -->
+                    <div class="page-content-body" id="mission" style="margin-top: 40px;">
+                        <h3 class="page-content-title" style="margin-top: 0;">使命与愿景</h3>
+                        
+                        <h4 style="color: var(--primary-color); margin: 25px 0 15px;">企业使命</h4>
+                        <p>通过提供高品质的卫浴产品与创新设计解决方案，提升人们的生活品质和卫浴体验，创造舒适、健康、美观的卫浴空间，让每一个家庭和企业都能享受到国际水准的卫浴生活。</p>
+                        
+                        <h4 style="color: var(--primary-color); margin: 25px 0 15px;">企业愿景</h4>
+                        <p>成为中国最具影响力的专业卫浴解决方案供应商，引领卫浴行业创新发展，打造国际知名卫浴品牌，成为客户首选的卫浴合作伙伴。</p>
+                        
+                        <h4 style="color: var(--primary-color); margin: 25px 0 15px;">经营理念</h4>
+                        <p><strong>专业：</strong>专注卫浴领域，深耕细作，提供专业的产品与服务。<br>
+                           <strong>创新：</strong>紧跟行业趋势，不断引进新技术、新产品、新设计。<br>
+                           <strong>诚信：</strong>诚信经营，言出必行，与客户建立长期信任关系。<br>
+                           <strong>发展：</strong>与客户、员工、合作伙伴共同发展，创造共享价值。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-column">
+            <div class="container">
+                <div class="footer-column-body">
+                    <div class="footer-nav-wrap">
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">关于我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html">公司简介</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#development">发展历程</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#values">企业文化</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#mission">使命愿景</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">产品中心</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">智能马桶系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">淋浴系统</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">浴缸系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">龙头花洒</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">新闻资讯</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">公司动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">行业动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">产品资讯</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">联系我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">联系方式</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">在线留言</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="jobs.html">人才招聘</a>
+                            </dd>
+                        </dl>
+                    </div>
+                    <div class="footer-qrcode-wrap">
+                        <div style="background-color: white; padding: 10px; border-radius: 8px; display: inline-block;">
+                            <i class="fas fa-qrcode fa-5x" style="color: #333;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-size: 0.9rem;">扫描二维码关注我们</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-power">
+            <div class="container">
+                <div class="footer-power-body">
+                    <span class="footer-power-text">Copyright © 卫浴风尚科技有限公司 版权所有</span>
+                    <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank">粤ICP备12345678号</a>
+                    <span class="footer-power-text">技术支持：卫浴风尚技术部</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/language.js"></script>
+<script>
+    // 导航栏滚动效果
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 50) {
+            $('.header').css('background-color', 'rgba(255, 255, 255, 0.95)');
+            $('.header').css('box-shadow', '0 5px 20px rgba(0, 0, 0, 0.1)');
+        } else {
+            $('.header').css('background-color', 'white');
+            $('.header').css('box-shadow', '0 2px 10px rgba(0, 0, 0, 0.1)');
+        }
+    });
+    
+    // 语言切换按钮
+    $('#languageSwitch').click(function() {
+        // 这里将调用language.js中的语言切换功能
+        toggleLanguage();
+    });
+    
+    // 侧边栏导航滚动效果
+    $(document).ready(function() {
+        $('.sidebar-nav-item-link').click(function(e) {
+            if ($(this).attr('href').startsWith('#')) {
+                e.preventDefault();
+                var target = $(this).attr('href');
+                $('html, body').animate({
+                    scrollTop: $(target).offset().top - 100
+                }, 500);
+            }
+        });
+        
+        // 当前页面导航高亮
+        var currentPage = window.location.pathname.split('/').pop();
+        $('.nav-link').each(function() {
+            if ($(this).attr('href') === currentPage) {
+                $(this).addClass('active');
+            } else {
+                $(this).removeClass('active');
+            }
+        });
+        
+        // 滚动时侧边栏高亮
+        $(window).scroll(function() {
+            var scrollPosition = $(window).scrollTop() + 150;
+            
+            $('.page-content-body, .timeline-section, .values-section').each(function() {
+                var target = $(this);
+                var targetId = target.attr('id');
+                
+                if (targetId) {
+                    var targetTop = target.offset().top;
+                    var targetBottom = targetTop + target.outerHeight();
+                    
+                    if (scrollPosition >= targetTop && scrollPosition <= targetBottom) {
+                        $('.sidebar-nav-item').removeClass('active');
+                        $('.sidebar-nav-item a[href="#' + targetId + '"]').parent().addClass('active');
+                    }
+                }
+            });
+        });
+    });
+    
+    // 动画效果
+    $(document).ready(function() {
+        // 当滚动到元素位置时添加动画类
+        function animateOnScroll() {
+            $('.timeline-item, .value-item, .page-content-body').each(function() {
+                var elementTop = $(this).offset().top;
+                var elementBottom = elementTop + $(this).outerHeight();
+                var viewportTop = $(window).scrollTop();
+                var viewportBottom = viewportTop + $(window).height();
+                
+                if (elementBottom > viewportTop && elementTop < viewportBottom) {
+                    $(this).addClass('animate__animated animate__fadeInUp');
+                }
+            });
+        }
+        
+        // 初始执行一次
+        animateOnScroll();
+        
+        // 滚动时执行
+        $(window).scroll(function() {
+            animateOnScroll();
+        });
+    });
+</script>
+</body>
+</html>

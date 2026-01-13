@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=3,minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+    <meta name="renderer" content="webkit" />
+    <meta name="force-rendering" content="webkit" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    
+<title>现货库存_卫浴风尚科技有限公司</title>
+<meta name="description" content="卫浴风尚科技有限公司 - 现货库存，快速发货，涵盖智能马桶、淋浴系统、浴缸、龙头花洒等全系列卫浴产品" />
+<meta name="keywords" content="卫浴现货, 库存产品, 智能马桶库存, 淋浴系统现货, 浴缸现货" />
+
+<link href="favicon.ico" rel="shortcut icon" type="image/x-icon" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+<style>
+    /* 全局样式 */
+    :root {
+        --primary-color: #1a6b9e;
+        --secondary-color: #0d4c73;
+        --accent-color: #ff9800;
+        --light-color: #f8f9fa;
+        --dark-color: #343a40;
+    }
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+        color: #333;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+    
+    .container {
+        max-width: 1200px;
+    }
+    
+    a {
+        color: var(--primary-color);
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    
+    a:hover {
+        color: var(--secondary-color);
+        text-decoration: none;
+    }
+    
+    .btn-primary {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        padding: 10px 25px;
+        border-radius: 4px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+        background-color: var(--secondary-color);
+        border-color: var(--secondary-color);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* 导航栏样式 */
+    .header {
+        background-color: white;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: all 0.3s ease;
+    }
+    
+    .navbar {
+        padding: 15px 0;
+    }
+    
+    .navbar-brand {
+        display: flex;
+        align-items: center;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--primary-color);
+    }
+    
+    .navbar-brand i {
+        font-size: 2rem;
+        margin-right: 10px;
+        color: var(--primary-color);
+    }
+    
+    .navbar-brand span {
+        color: var(--accent-color);
+    }
+    
+    .navbar-nav {
+        margin-left: auto;
+    }
+    
+    .nav-item {
+        margin: 0 5px;
+    }
+    
+    .nav-link {
+        font-weight: 600;
+        color: var(--dark-color) !important;
+        padding: 8px 15px !important;
+        border-radius: 4px;
+        position: relative;
+        transition: all 0.3s ease;
+    }
+    
+    .nav-link:hover, .nav-link.active {
+        color: var(--primary-color) !important;
+        background-color: rgba(26, 107, 158, 0.05);
+    }
+    
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 15px;
+        right: 15px;
+        height: 2px;
+        background-color: var(--primary-color);
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+    }
+    
+    .nav-link:hover::after, .nav-link.active::after {
+        transform: scaleX(1);
+    }
+    
+    
+    .navbar-toggler {
+        border: none;
+        padding: 5px 10px;
+    }
+    
+    .navbar-toggler:focus {
+        outline: none;
+        box-shadow: none;
+    }
+    
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2826, 107, 158, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    
+    /* 页面横幅 */
+    .page-banner {
+        margin-top: 76px;
+        position: relative;
+        height: 600px;
+        overflow: hidden;
+    }
+    
+    .full-image-wrap {
+        width: 100%;
+        height: 100%;
+        position: relative;
+    }
+    
+    .full-image-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .page-banner-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 20px;
+    }
+    
+    .page-banner-title {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    }
+    
+    .page-banner-subtitle {
+        font-size: 1.2rem;
+        max-width: 800px;
+        margin: 0 auto;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    }
+    
+    /* 当前位置导航 */
+    .global-position-wrap {
+        background-color: var(--light-color);
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .global-position-body {
+        display: flex;
+        align-items: center;
+    }
+    
+    .global-position-text {
+        color: #666;
+        font-size: 0.95rem;
+    }
+    
+    .global-position-text a {
+        color: #666;
+        transition: color 0.3s ease;
+    }
+    
+    .global-position-text a:hover {
+        color: var(--primary-color);
+    }
+    
+    /* 主体内容区域 */
+    .page-body {
+        padding: 60px 0;
+    }
+    
+    .page-with-sidebar {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -15px;
+    }
+    
+    .page-sidebar-wrap {
+        flex: 0 0 25%;
+        max-width: 25%;
+        padding: 0 15px;
+    }
+    
+    .sidebar-card {
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 30px;
+    }
+    
+    .sidebar-card-title {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 20px;
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin: 0;
+    }
+    
+    .sidebar-card-body {
+        padding: 20px;
+    }
+    
+    .sidebar-nav-list {
+        list-style: none;
+    }
+    
+    .sidebar-nav-item {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .sidebar-nav-item:last-child {
+        border-bottom: none;
+    }
+    
+    .sidebar-nav-item-link {
+        color: #666;
+        font-weight: 600;
+        display: block;
+        transition: all 0.3s ease;
+        position: relative;
+        padding-left: 15px;
+    }
+    
+    .sidebar-nav-item-link:hover, .sidebar-nav-item.active .sidebar-nav-item-link {
+        color: var(--primary-color);
+        padding-left: 20px;
+    }
+    
+    .sidebar-nav-item-link::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 6px;
+        height: 6px;
+        background-color: var(--primary-color);
+        border-radius: 50%;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    
+    .sidebar-nav-item-link:hover::before, .sidebar-nav-item.active .sidebar-nav-item-link::before {
+        opacity: 1;
+    }
+    
+    .sidebar-contact-list {
+        list-style: none;
+    }
+    
+    .sidebar-contact-item {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .sidebar-contact-item:last-child {
+        border-bottom: none;
+    }
+    
+    .sidebar-contact-item-title {
+        font-weight: 600;
+        color: var(--primary-color);
+        margin-bottom: 5px;
+    }
+    
+    .sidebar-contact-item-value {
+        color: #666;
+    }
+    
+    .page-content-wrap {
+        flex: 0 0 75%;
+        max-width: 75%;
+        padding: 0 15px;
+    }
+    
+    .page-content-title {
+        font-size: 2.2rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 30px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid var(--primary-color);
+        position: relative;
+    }
+    
+    .page-content-title::after {
+        content: '';
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 100px;
+        height: 2px;
+        background-color: var(--accent-color);
+    }
+    
+    /* 库存表格样式 */
+    .inventory-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 30px;
+    }
+    
+    .inventory-table thead {
+        background-color: var(--primary-color);
+        color: white;
+    }
+    
+    .inventory-table th {
+        padding: 18px 15px;
+        text-align: left;
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+    
+    .inventory-table tbody tr {
+        border-bottom: 1px solid #eee;
+        transition: all 0.3s ease;
+    }
+    
+    .inventory-table tbody tr:last-child {
+        border-bottom: none;
+    }
+    
+    .inventory-table tbody tr:hover {
+        background-color: rgba(26, 107, 158, 0.05);
+    }
+    
+    .inventory-table td {
+        padding: 16px 15px;
+        color: #555;
+    }
+    
+    .inventory-table .product-name {
+        font-weight: 600;
+        color: var(--primary-color);
+    }
+    
+    .inventory-table .product-model {
+        color: #666;
+        font-family: 'Courier New', monospace;
+    }
+    
+    .inventory-table .product-origin {
+        color: #666;
+    }
+    
+    .inventory-table .product-price {
+        font-weight: 700;
+        color: var(--accent-color);
+    }
+    
+    .inventory-table .product-action {
+        text-align: center;
+    }
+    
+    .product-action-btn {
+        display: inline-block;
+        background-color: var(--primary-color);
+        color: white;
+        padding: 6px 15px;
+        border-radius: 4px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .product-action-btn:hover {
+        background-color: var(--secondary-color);
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* 库存说明 */
+    .inventory-info {
+        background-color: rgba(26, 107, 158, 0.05);
+        border-left: 4px solid var(--accent-color);
+        padding: 20px;
+        margin-bottom: 40px;
+        border-radius: 4px;
+    }
+    
+    .inventory-info h4 {
+        color: var(--primary-color);
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+    }
+    
+    .inventory-info p {
+        color: #666;
+        margin-bottom: 5px;
+    }
+    
+    /* 页脚样式 */
+    .footer {
+        background-color: var(--secondary-color);
+        color: white;
+    }
+    
+    .footer-column {
+        padding: 60px 0;
+    }
+    
+    .footer-column-body {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    
+    .footer-nav-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        flex: 1;
+    }
+    
+    .footer-nav {
+        flex: 1;
+        min-width: 200px;
+        margin-bottom: 30px;
+        padding-right: 30px;
+    }
+    
+    .footer-nav-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: white;
+    }
+    
+    .footer-nav-item {
+        margin-bottom: 10px;
+    }
+    
+    .footer-nav-link {
+        color: rgba(255, 255, 255, 0.8);
+        transition: all 0.3s ease;
+    }
+    
+    .footer-nav-link:hover {
+        color: white;
+        padding-left: 5px;
+    }
+    
+    .footer-qrcode-wrap {
+        flex: 0 0 200px;
+        text-align: center;
+    }
+    
+    .footer-qrcode {
+        max-width: 150px;
+        border-radius: 8px;
+    }
+    
+    .footer-power {
+        background-color: rgba(0, 0, 0, 0.2);
+        padding: 20px 0;
+        text-align: center;
+    }
+    
+    .footer-power-body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    
+    .footer-power-text, .footer-power a {
+        color: rgba(255, 255, 255, 0.8);
+        margin: 0 10px;
+        font-size: 0.9rem;
+    }
+    
+    .footer-power a:hover {
+        color: white;
+    }
+    
+    /* 响应式设计 */
+    @media (max-width: 992px) {
+        .page-sidebar-wrap {
+            flex: 0 0 100%;
+            max-width: 100%;
+            margin-bottom: 40px;
+        }
+        
+        .page-content-wrap {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .navbar-nav {
+            text-align: center;
+            padding: 15px 0;
+        }
+        
+        .nav-item {
+            margin: 5px 0;
+        }
+        
+        .page-banner {
+            height: 250px;
+        }
+        
+        .page-banner-title {
+            font-size: 2.2rem;
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1.1rem;
+        }
+        
+        .page-content-title {
+            font-size: 1.8rem;
+        }
+        
+        .inventory-table {
+            display: block;
+            overflow-x: auto;
+        }
+        
+        .footer-nav {
+            flex: 0 0 100%;
+            max-width: 100%;
+            text-align: center;
+            padding-right: 0;
+        }
+        
+        .footer-qrcode-wrap {
+            flex: 0 0 100%;
+            max-width: 100%;
+            margin-top: 30px;
+        }
+    }
+    
+    @media (max-width: 576px) {
+        .page-banner {
+            height: 200px;
+        }
+        
+        .page-banner-title {
+            font-size: 1.8rem;
+        }
+        
+        .page-banner-subtitle {
+            font-size: 1rem;
+        }
+        
+        .page-content-title {
+            font-size: 1.6rem;
+        }
+        
+        .inventory-table th, 
+        .inventory-table td {
+            padding: 12px 8px;
+            font-size: 0.9rem;
+        }
+    }
+</style>
+</head>
+<body>
+<div class="single-page sub-page">
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-bath"></i> 卫浴<span>风尚</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">首页</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">关于我们</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">产品中心</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="stock.html">现货库存</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">新闻资讯</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="jobs.html">人才招聘</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">联系我们</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- 页面横幅 -->
+    <div class="page-banner">
+        <div class="full-image-wrap">
+            <img src="t3.jpg" alt="现货库存" />
+        </div>
+        <div class="page-banner-content">
+            <h1 class="page-banner-title">现货库存</h1>
+            <p class="page-banner-subtitle">我们拥有丰富的现货库存，涵盖全系列卫浴产品，确保快速发货，满足您的紧急需求</p>
+        </div>
+    </div>
+    
+    <!-- 当前位置导航 -->
+    <div class="global-position-wrap">
+        <div class="container">
+            <div class="global-position-body">
+                <div class="global-position-text">
+                    当前位置： <a href='index.html'>首页</a> &gt; <a href='stock.html'>现货库存</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 主体内容 -->
+    <main class="page-body">
+        <div class="container">
+            <div class="page-with-sidebar">
+                <!-- 侧边栏 -->
+                <div class="page-sidebar-wrap">
+                    <div class="sidebar">
+                        <div class="sidebar-nav sidebar-card">
+                            <h2 class="sidebar-nav-title sidebar-card-title">库存分类</h2>
+                            <div class="sidebar-nav-body sidebar-card-body">
+                                <ul class="sidebar-nav-list">
+                                    <li class="sidebar-nav-item active">
+                                        <a class="sidebar-nav-item-link" href="#all">全部库存</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#toilet">智能马桶</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#shower">淋浴系统</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#bath">浴缸系列</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#faucet">龙头花洒</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#cabinet">浴室柜</a>
+                                    </li>
+                                    <li class="sidebar-nav-item">
+                                        <a class="sidebar-nav-item-link" href="#accessory">配件辅材</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="sidebar-contact sidebar-card">
+                            <h2 class="sidebar-contact-title sidebar-card-title">联系我们</h2>
+                            <div class="sidebar-contact-body sidebar-card-body">
+                                <ul class="sidebar-contact-list">
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">联系电话：</span>
+                                        <span class="sidebar-contact-item-value">0755-2688-9971</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">联系邮箱：</span>
+                                        <span class="sidebar-contact-item-value">info@weiyufengshang.com</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">公司地址：</span>
+                                        <span class="sidebar-contact-item-value">深圳市南山区创新大道智慧广场B座18楼</span>
+                                    </li>
+                                    <li class="sidebar-contact-item">
+                                        <span class="sidebar-contact-item-title">营业时间：</span>
+                                        <span class="sidebar-contact-item-value">周一至周五 9:00-18:00</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 主要内容 -->
+                <div class="page-content-wrap">
+                    <h3 class="page-content-title">现货库存清单</h3>
+                    
+                    <!-- 库存说明 -->
+                    <div class="inventory-info">
+                        <h4>库存说明：</h4>
+                        <p>1. 以下产品均为现货库存，下单后24小时内可安排发货；</p>
+                        <p>2. 价格如有变动，以最新报价为准；</p>
+                        <p>3. 批量采购可享受优惠价格，详情请咨询客服；</p>
+                        <p>4. 库存实时更新，具体数量请咨询销售人员；</p>
+                        <p>5. 支持全国范围内物流配送，并提供安装指导服务。</p>
+                    </div>
+                    
+                    <!-- 库存表格 -->
+                    <table class="inventory-table">
+                        <thead>
+                            <tr>
+                                <th width="8%">序号</th>
+                                <th width="25%">产品名称</th>
+                                <th width="25%">型号规格</th>
+                                <th width="17%">产地</th>
+                                <th width="15%">单价</th>
+                                <th width="10%">操作</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- 智能马桶 -->
+                            <tr class="inventory-item" data-category="toilet">
+                                <td>1</td>
+                                <td class="product-name">科勒智能马桶 K-9901</td>
+                                <td class="product-model">K-9901-CP</td>
+                                <td class="product-origin">美国科勒</td>
+                                <td class="product-price">¥8,999</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="toilet">
+                                <td>2</td>
+                                <td class="product-name">TOTO智能马桶 CW988B</td>
+                                <td class="product-model">CW988B-NW</td>
+                                <td class="product-origin">日本TOTO</td>
+                                <td class="product-price">¥7,850</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="toilet">
+                                <td>3</td>
+                                <td class="product-name">九牧智能马桶 Z1S600</td>
+                                <td class="product-model">Z1S600-CS</td>
+                                <td class="product-origin">中国九牧</td>
+                                <td class="product-price">¥5,299</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="toilet">
+                                <td>4</td>
+                                <td class="product-name">杜拉维特智能马桶盖</td>
+                                <td class="product-model">Sensowash Starck C</td>
+                                <td class="product-origin">德国杜拉维特</td>
+                                <td class="product-price">¥3,680</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            
+                            <!-- 淋浴系统 -->
+                            <tr class="inventory-item" data-category="shower">
+                                <td>5</td>
+                                <td class="product-name">汉斯格雅飞雨淋浴系统</td>
+                                <td class="product-model">Raindance Select E300</td>
+                                <td class="product-origin">德国汉斯格雅</td>
+                                <td class="product-price">¥3,200</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="shower">
+                                <td>6</td>
+                                <td class="product-name">科勒恒温花洒</td>
+                                <td class="product-model">K-99276T-CP</td>
+                                <td class="product-origin">美国科勒</td>
+                                <td class="product-price">¥2,850</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="shower">
+                                <td>7</td>
+                                <td class="product-name">高仪淋浴花洒</td>
+                                <td class="product-model">27389000</td>
+                                <td class="product-origin">德国高仪</td>
+                                <td class="product-price">¥2,650</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            
+                            <!-- 浴缸系列 -->
+                            <tr class="inventory-item" data-category="bath">
+                                <td>8</td>
+                                <td class="product-name">TOTO亚克力浴缸</td>
+                                <td class="product-model">FBY1520HP</td>
+                                <td class="product-origin">日本TOTO</td>
+                                <td class="product-price">¥5,600</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="bath">
+                                <td>9</td>
+                                <td class="product-name">科勒铸铁浴缸</td>
+                                <td class="product-model">K-715T-C-0</td>
+                                <td class="product-origin">美国科勒</td>
+                                <td class="product-price">¥7,200</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="bath">
+                                <td>10</td>
+                                <td class="product-name">浪鲸按摩浴缸</td>
+                                <td class="product-model">SSWW-1018</td>
+                                <td class="product-origin">中国浪鲸</td>
+                                <td class="product-price">¥12,500</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            
+                            <!-- 龙头花洒 -->
+                            <tr class="inventory-item" data-category="faucet">
+                                <td>11</td>
+                                <td class="product-name">摩恩抽拉式厨房龙头</td>
+                                <td class="product-model">GN68000</td>
+                                <td class="product-origin">美国摩恩</td>
+                                <td class="product-price">¥1,280</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="faucet">
+                                <td>12</td>
+                                <td class="product-name">汉斯格雅面盆龙头</td>
+                                <td class="product-model">31626007</td>
+                                <td class="product-origin">德国汉斯格雅</td>
+                                <td class="product-price">¥1,950</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="faucet">
+                                <td>13</td>
+                                <td class="product-name">科勒浴室面盆龙头</td>
+                                <td class="product-model">K-8617-4-CP</td>
+                                <td class="product-origin">美国科勒</td>
+                                <td class="product-price">¥1,450</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            
+                            <!-- 浴室柜 -->
+                            <tr class="inventory-item" data-category="cabinet">
+                                <td>14</td>
+                                <td class="product-name">九牧实木浴室柜</td>
+                                <td class="product-model">A2038-80</td>
+                                <td class="product-origin">中国九牧</td>
+                                <td class="product-price">¥3,280</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="cabinet">
+                                <td>15</td>
+                                <td class="product-name">心海伽蓝浴室柜</td>
+                                <td class="product-model">SHKL-8026</td>
+                                <td class="product-origin">中国心海伽蓝</td>
+                                <td class="product-price">¥2,950</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            
+                            <!-- 配件辅材 -->
+                            <tr class="inventory-item" data-category="accessory">
+                                <td>16</td>
+                                <td class="product-name">卫浴安装配件包</td>
+                                <td class="product-model">WY-PJ-001</td>
+                                <td class="product-origin">卫浴风尚</td>
+                                <td class="product-price">¥280</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="accessory">
+                                <td>17</td>
+                                <td class="product-name">角阀套装(4只装)</td>
+                                <td class="product-model">WY-JF-004</td>
+                                <td class="product-origin">卫浴风尚</td>
+                                <td class="product-price">¥150</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="accessory">
+                                <td>18</td>
+                                <td class="product-name">下水管组件</td>
+                                <td class="product-model">WY-XG-001</td>
+                                <td class="product-origin">卫浴风尚</td>
+                                <td class="product-price">¥85</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="accessory">
+                                <td>19</td>
+                                <td class="product-name">密封胶(300ml)</td>
+                                <td class="product-model">WY-MFJ-300</td>
+                                <td class="product-origin">卫浴风尚</td>
+                                <td class="product-price">¥45</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                            <tr class="inventory-item" data-category="accessory">
+                                <td>20</td>
+                                <td class="product-name">软管(40cm)</td>
+                                <td class="product-model">WY-RG-40</td>
+                                <td class="product-origin">卫浴风尚</td>
+                                <td class="product-price">¥35</td>
+                                <td class="product-action">
+                                    <button class="product-action-btn">咨询</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <!-- 库存提示 -->
+                    <div class="inventory-info">
+                        <h4>温馨提示：</h4>
+                        <p>1. 以上价格为零售参考价，实际价格可能因采购数量、运输距离等因素有所调整；</p>
+                        <p>2. 库存数量实时变动，购买前请与销售人员确认库存情况；</p>
+                        <p>3. 支持线上咨询、电话下单、到店自提等多种购买方式；</p>
+                        <p>4. 如需查看更详细的库存清单或获取最新报价，请直接联系我们的销售人员。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-column">
+            <div class="container">
+                <div class="footer-column-body">
+                    <div class="footer-nav-wrap">
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">关于我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html">公司简介</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#development">发展历程</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="about.html#values">企业文化</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">产品中心</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">智能马桶系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">淋浴系统</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">浴缸系列</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="products.html">龙头花洒</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">新闻资讯</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">公司动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">行业动态</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="news.html">产品资讯</a>
+                            </dd>
+                        </dl>
+                        <dl class="footer-nav">
+                            <dt class="footer-nav-title">联系我们</dt>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">联系方式</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="contact.html">在线留言</a>
+                            </dd>
+                            <dd class="footer-nav-item">
+                                <a class="footer-nav-link" href="jobs.html">人才招聘</a>
+                            </dd>
+                        </dl>
+                    </div>
+                    <div class="footer-qrcode-wrap">
+                        <div style="background-color: white; padding: 10px; border-radius: 8px; display: inline-block;">
+                            <i class="fas fa-qrcode fa-5x" style="color: #333;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-size: 0.9rem;">扫描二维码关注我们</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-power">
+            <div class="container">
+                <div class="footer-power-body">
+                    <span class="footer-power-text">Copyright © 卫浴风尚科技有限公司 版权所有</span>
+                    <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank">粤ICP备12345678号</a>
+                    <span class="footer-power-text">技术支持：卫浴风尚技术部</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/language.js"></script>
+<script>
+    // 导航栏滚动效果
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 50) {
+            $('.header').css('background-color', 'rgba(255, 255, 255, 0.95)');
+            $('.header').css('box-shadow', '0 5px 20px rgba(0, 0, 0, 0.1)');
+        } else {
+            $('.header').css('background-color', 'white');
+            $('.header').css('box-shadow', '0 2px 10px rgba(0, 0, 0, 0.1)');
+        }
+    });
+    
+    // 语言切换按钮
+    $('#languageSwitch').click(function() {
+        // 这里将调用language.js中的语言切换功能
+        toggleLanguage();
+    });
+    
+    // 库存分类筛选
+    $(document).ready(function() {
+        // 当前页面导航高亮
+        var currentPage = window.location.pathname.split('/').pop();
+        $('.nav-link').each(function() {
+            if ($(this).attr('href') === currentPage) {
+                $(this).addClass('active');
+            } else {
+                $(this).removeClass('active');
+            }
+        });
+        
+        // 侧边栏分类筛选
+        $('.sidebar-nav-item-link').click(function(e) {
+            e.preventDefault();
+            var filter = $(this).attr('href').replace('#', '');
+            
+            // 更新侧边栏激活状态
+            $('.sidebar-nav-item').removeClass('active');
+            $(this).parent().addClass('active');
+            
+            // 执行筛选
+            if (filter === 'all') {
+                $('.inventory-item').show();
+            } else {
+                $('.inventory-item').hide();
+                $('.inventory-item[data-category="' + filter + '"]').show();
+            }
+            
+            // 滚动到表格顶部
+            $('html, body').animate({
+                scrollTop: $('.inventory-table').offset().top - 100
+            }, 500);
+        });
+        
+        // 咨询按钮点击事件
+        $('.product-action-btn').click(function() {
+            var productName = $(this).closest('tr').find('.product-name').text();
+            var productModel = $(this).closest('tr').find('.product-model').text();
+            var productPrice = $(this).closest('tr').find('.product-price').text();
+            
+            alert('您正在咨询：' + productName + '\n型号：' + productModel + '\n价格：' + productPrice + '\n我们的客服人员将尽快与您联系！');
+        });
+        
+        // 表格行悬停效果
+        $('.inventory-table tbody tr').hover(
+            function() {
+                $(this).css('transform', 'translateY(-2px)');
+                $(this).css('box-shadow', '0 5px 15px rgba(0, 0, 0, 0.05)');
+            },
+            function() {
+                $(this).css('transform', 'translateY(0)');
+                $(this).css('box-shadow', 'none');
+            }
+        );
+        
+        // 动画效果
+        function animateOnScroll() {
+            $('.inventory-item').each(function() {
+                var elementTop = $(this).offset().top;
+                var elementBottom = elementTop + $(this).outerHeight();
+                var viewportTop = $(window).scrollTop();
+                var viewportBottom = viewportTop + $(window).height();
+                
+                if (elementBottom > viewportTop && elementTop < viewportBottom) {
+                    $(this).addClass('animate__animated animate__fadeInUp');
+                }
+            });
+        }
+        
+        // 初始执行一次
+        animateOnScroll();
+        
+        // 滚动时执行
+        $(window).scroll(function() {
+            animateOnScroll();
+        });
+    });
+</script>
+</body>
+</html>
